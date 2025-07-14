@@ -1,7 +1,7 @@
 ---
 layout: post
-title: My Python Dev Environment for Production Grade Projects
-subtitle: A guide to setting up a producti/on/ve Python dev environment
+title: My Python Development Environment for Production-Ready Software Projects
+subtitle: A guide to setting up a production-ready Python dev environment
 tags: tools
 description: |
   In this post, I share the tools, libraries, configs, and other integrations I use for building production-grade Python applications.
@@ -11,8 +11,8 @@ keywords:
   - vscode
   - productivity
   - tools
-image: ../img/posts/2025/2025-04-03/justitiabrunnen_cover.jpg
-share-img: ../img/posts/2025/2025-04-03/justitiabrunnen_cover.jpg
+image: ../img/posts/2025/2025-07-27/wall-stones_cover.JPG
+share-img: ../img/posts/2025/2025-07-27/wall-stones_cover.JPG
 show-avatar: false
 toc: true
 mathjax: true
@@ -94,59 +94,6 @@ Like this, we keep the browser application light while delegating the heavy lift
 
 <https://docs.astral.sh/uv/guides/projects/#creating-a-new-project>
 
-# GitHub Specifics
-
-## GitHub Actions
-
-I use GitHub Actions for Continous Integration for both API and UI pipelines.
-My typical workflow for `project-api` looks like this:
-
-```yaml
-name: CI-API
-
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
-
-jobs:
-  build-and-test:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
-      - name: Build Docker image
-        run: docker build -t project-api:ci ./project-api
-      - name: Run tests
-        run: docker run --rm project-api:ci pytest
-```
-
-## Dependabot
-
-```yml
-# Sample dependabot config
-version: 2
-updates:
-- package-ecosystem: "pip"
-  directory: "/<path-to-directory-containing-requirements-or-pyproject.toml>"
-  schedule:
-    interval: "daily"
-  open-pull-requests-limit: 1
-```
-
-## Pre-commit Hooks
-
-<https://pre-commit.com/>
-
-<https://github.com/astral-sh/ruff-pre-commit>
-
-## Gitleaks
-
-<https://github.com/gitleaks/gitleaks>
-
 # Python Specifics
 
 ## uv
@@ -219,7 +166,60 @@ I use [MkDocs](https://www.mkdocs.org/) for documentation, which is a static
 
 I use [FastAPI](https://fastapi.tiangolo.com/) for building APIs.
 
-# Infrastructure
+# Version Control
+
+## GitHub Actions
+
+I use GitHub Actions for Continous Integration for both API and UI pipelines.
+My typical workflow for `project-api` looks like this:
+
+```yaml
+name: CI-API
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name: Build Docker image
+        run: docker build -t project-api:ci ./project-api
+      - name: Run tests
+        run: docker run --rm project-api:ci pytest
+```
+
+## Dependabot
+
+```yml
+# Sample dependabot config
+version: 2
+updates:
+- package-ecosystem: "pip"
+  directory: "/<path-to-directory-containing-requirements-or-pyproject.toml>"
+  schedule:
+    interval: "daily"
+  open-pull-requests-limit: 1
+```
+
+## Pre-commit Hooks
+
+<https://pre-commit.com/>
+
+<https://github.com/astral-sh/ruff-pre-commit>
+
+## Gitleaks
+
+<https://github.com/gitleaks/gitleaks>
+
+# Infrastructure Management
 
 ## Make
 
@@ -271,24 +271,64 @@ Make is a powerful tool that can help you automate almost anything in your devel
 
 ## Docker
 
-Use docker for deployments.
+Docker is a tool that allows you to package your application and its dependencies into a container, including everything needed to run, such as libraries, system tools, code, and runtime.
 Even if you are using GPU-enabled VMs, use Docker and expose the GPU to the container with the following parameter.
+
+When working locally, we use Docker Compose to connect all the Docker images to the same network. Like Docker with dependencies, Docker Compose helps you encapsulate your whole application network and separate it from the rest of your local applications.
+
+To fully understand this, let’s take a look at a `docker-compose.yml` file:
+
+```yaml
+version: '3.8'
+services:
+  project-api:
+    build:
+      context: ./project-api
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./project-api:/app
+    environment:
+      - ENV_VAR=value
+    networks:
+      - project-network
+  project-ui:
+    build:
+      context: ./project-ui
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    networks:
+      - project-network
+networks:
+  project-network:
+    driver: bridge
+```
 
 ```bash
 # Example Docker command to run a container with GPU support
 docker run --gpus all ...
 ```
 
-Further, use multi-stage builds where you use poetry/uv to build the package and then copy the built package to a smaller base image on top of python:3.XX-slim.
+Note that in the `docker-compose.yml` file, we define two services: `project-api` and `project-ui`.
+Each service has its own build context (`Dockerfile`), ports, volumes, and environment variables.
+
+Here is a sample Dockerfile for the `project-api` service:
 
 ```dockerfile
-# Sample Dockerfile
-FROM python:3.XX-slim AS builder
+FROM python:3.11-slim
+# Install system dependencies
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
+# Set the PATH to include uv
 WORKDIR /app
-COPY pyproject.toml poetry.lock ./
-RUN pip install poetry && poetry install --no-dev
-COPY . .
-RUN poetry build
+COPY uv.lock pyproject.toml README.md ./
+RUN uv sync --frozen --no-cache
+# Bring in the actual application code
+COPY src/app app/
+COPY tools tools/
+# Define a command to run the application
+CMD ["/app/.venv/bin/fastapi", "run", "project/infrastructure/api.py", "--port", "8000", "--host", "0.0.0.0"]
 ```
 
 # External Resources
