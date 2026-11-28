@@ -24,10 +24,10 @@ author: cesarsotovalero
 published: true
 ---
 
-In December 2021, a critical flaw in Log4j, a small Java logging library used almost everywhere, sent organizations around the world scrambling to answer one question: *where do we use it?*[^1]
+In December 2021, a critical flaw in Log4j, a small Java logging library used almost everywhere, sent organizations around the world scrambling to answer one question: _where do we use it?_[^1]
 Teams with an inventory of their dependencies answered in hours, and everyone else started grepping (I wrote about it in [an earlier post](/blog/why-debloating-third-party-software)).
 
-Now ask the AI version: *which of our systems call which model, at which version, with which prompt, and with access to which tools?*
+Now ask the AI version: _which of our systems call which model, at which version, with which prompt, and with access to which tools?_
 In a 2026 benchmark of 26 systemically important banks, fewer than half had a centralized, tool-based AI inventory, and 46% had experienced an AI-related issue or incident in the previous twelve months.[^2]
 
 During [my PhD at KTH](/files/thesis/2023_debloating-java-dependencies_kth-phd-thesis_cesar-soto-valero.pdf), I studied how software dependencies bloat, break, and quietly turn into liabilities.[^3] [^4]
@@ -41,6 +41,8 @@ It is the strangest one we have adopted (no source code, no semantic versioning,
 The running example is the covenant pipeline from [my post on reading financial documents](/blog/reading-financial-documents-with-ai), which extracts values like EBITDA and net debt from borrowers' quarterly reports.
 I'll cover what such a pipeline really depends on, six habits from the software supply chain (pin, test, inventory, debloat, verify, and exit) with code you can adapt, and why financial institutions should adopt them ASAP.
 
+**Update:** This post was featured in _TLDR AI_ [https://tldr.tech/ai/2026-11-27](https://tldr.tech/ai/2026-11-27), the biggest AI newsletter in the world with 1M+ readers!
+
 <figure class="jb_picture">
   {% responsive_image width: "100%" border: "0px solid #808080" path: img/posts/2026/2026-11-26/rail-network-map.jpg alt: "Detail of the Stockholm rail network map, with metro, commuter rail, and light rail lines converging on T-Centralen" %}
   <figcaption class="stroke">
@@ -52,7 +54,7 @@ I'll cover what such a pipeline really depends on, six habits from the software 
 
 On paper, the covenant pipeline has one dependency: "the model."
 Figure 1 shows the real graph.
-As in any package manager, there are *direct* dependencies, which you choose and can pin, and *transitive* ones, which arrive with them.
+As in any package manager, there are _direct_ dependencies, which you choose and can pin, and _transitive_ ones, which arrive with them.
 
 <figure class="jb_picture">
   <img src="/img/posts/2026/2026-11-26/01-dependency-closure.drawio.svg" alt="Dependency graph of an LLM application. Direct dependencies (prompt and output schema, agent tools, retrieval index, LLM) can be pinned. Transitive ones (embedding model, serving stack, weights and training data, region and jurisdiction) arrive with them, each with a documented failure mode." width="100%" style="border: 1px solid #808080;">
@@ -89,38 +91,41 @@ From the 4.6 generation onward, the dateless ID is itself a pinned snapshot.[^8]
 OpenAI lists both moving names like `gpt-5` and dated snapshots like `gpt-5-2025-08-07`.[^9]
 
 Second, pin more than the model.
-The pipeline's behavior depends on everything in Figure 1 that *can* be pinned.
-Build systems like Nix call the full set of things a build depends on its *closure*, and that is the right unit here:
+The pipeline's behavior depends on everything in Figure 1 that _can_ be pinned.
+Build systems like Nix call the full set of things a build depends on its _closure_, and that is the right unit here:
 
 {% highlight yaml linenos %}
+
 # ai-lock.yaml for covenant-monitor (hashes shortened)
+
 release: 3.2.0
 model:
-  provider: provider-a
-  id: model-x-2026-09-15            # a pinned snapshot, never an alias
-  region: eu-north                  # residency is part of the contract
-  params: {temperature: 0, max_output_tokens: 2048}
+provider: provider-a
+id: model-x-2026-09-15 # a pinned snapshot, never an alias
+region: eu-north # residency is part of the contract
+params: {temperature: 0, max_output_tokens: 2048}
 prompt:
-  file: prompts/extract_covenants.md
-  sha256: 9f2c71d0...               # an edit is a release
+file: prompts/extract_covenants.md
+sha256: 9f2c71d0... # an edit is a release
 output_schema:
-  file: schemas/covenant_values.json
-  sha256: 0b7e44a1...
-tools:                              # only the tools this agent actually calls
-  - name: filings_search
-    server: filings-mcp 1.4.0
-    definition_sha256: 3c91f0aa...  # name, description, and input schema
-retrieval:
-  embedding_model: embed-v3-2026-05-01  # changing it means re-embedding everything
+file: schemas/covenant_values.json
+sha256: 0b7e44a1...
+tools: # only the tools this agent actually calls
+
+- name: filings_search
+  server: filings-mcp 1.4.0
+  definition_sha256: 3c91f0aa... # name, description, and input schema
+  retrieval:
+  embedding_model: embed-v3-2026-05-01 # changing it means re-embedding everything
   index_snapshot: 2026-11-20
-gate:
+  gate:
   gold_set: covenant-gold-v7
   runs_per_item: 5
-fallback:
+  fallback:
   provider: self-hosted
   id: open-model-y
-  revision: 4f1c3e0b8d6a...         # a commit SHA on the model hub
-{% endhighlight %}
+  revision: 4f1c3e0b8d6a... # a commit SHA on the model hub
+  {% endhighlight %}
 
 Every line is a release lever, including the prompt, which teams rarely treat that way: in a study of 1,262 prompt changes across 243 open-source repositories, only 21.9% were documented in commit messages.[^10]
 
@@ -135,47 +140,44 @@ from pathlib import Path
 
 import yaml
 
-MIN_RUNWAY = timedelta(days=90)  # time we need to migrate before a pin retires
-
+MIN_RUNWAY = timedelta(days=90) # time we need to migrate before a pin retires
 
 def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
+digest = hashlib.sha256()
+with path.open("rb") as f:
+for chunk in iter(lambda: f.read(1 << 20), b""):
+digest.update(chunk)
+return digest.hexdigest()
 
 def tool_fingerprint(tool: dict) -> str:
-    """Hash of what the model reads: the tool's name, description, and input schema."""
-    seen = {k: tool.get(k) for k in ("name", "description", "inputSchema")}
-    return hashlib.sha256(json.dumps(seen, sort_keys=True).encode()).hexdigest()
-
+"""Hash of what the model reads: the tool's name, description, and input schema."""
+seen = {k: tool.get(k) for k in ("name", "description", "inputSchema")}
+return hashlib.sha256(json.dumps(seen, sort_keys=True).encode()).hexdigest()
 
 def verify_lock(lock_file: Path, catalog: dict, live_tools: list[dict], today: date) -> list[str]:
-    """Return every reason why the running system no longer matches its lockfile."""
-    lock, root, problems = yaml.safe_load(lock_file.read_text()), lock_file.parent, []
-    for part in ("prompt", "output_schema"):
-        if sha256_file(root / lock[part]["file"]) != lock[part]["sha256"]:
-            problems.append(f"{part}: {lock[part]['file']} changed without a release")
-    for role in ("model", "fallback"):
-        model_id = lock[role]["id"]
-        entry = catalog.get(model_id, {})
-        if entry.get("kind") != "snapshot":
-            problems.append(f"{role}: {model_id} is not a pinned snapshot")
-        elif entry.get("retires") and entry["retires"] - today < MIN_RUNWAY:
-            problems.append(f"{role}: {model_id} retires on {entry['retires']}")
-    pinned = {t["name"]: t["definition_sha256"] for t in lock["tools"]}
-    for tool in live_tools:
-        if pinned.get(tool["name"]) != tool_fingerprint(tool):
-            problems.append(f"tool {tool['name']}: unpinned, or changed since approval")
-    return problems
+"""Return every reason why the running system no longer matches its lockfile."""
+lock, root, problems = yaml.safe_load(lock_file.read_text()), lock_file.parent, []
+for part in ("prompt", "output_schema"):
+if sha256_file(root / lock[part]["file"]) != lock[part]["sha256"]:
+problems.append(f"{part}: {lock[part]['file']} changed without a release")
+for role in ("model", "fallback"):
+model_id = lock[role]["id"]
+entry = catalog.get(model_id, {})
+if entry.get("kind") != "snapshot":
+problems.append(f"{role}: {model_id} is not a pinned snapshot")
+elif entry.get("retires") and entry["retires"] - today < MIN_RUNWAY:
+problems.append(f"{role}: {model_id} retires on {entry['retires']}")
+pinned = {t["name"]: t["definition_sha256"] for t in lock["tools"]}
+for tool in live_tools:
+if pinned.get(tool["name"]) != tool_fingerprint(tool):
+problems.append(f"tool {tool['name']}: unpinned, or changed since approval")
+return problems
 {% endhighlight %}
 
 The `catalog` is your own registry metadata (snapshot or alias, and the retirement date), built from the providers' model and deprecation pages.
 `MIN_RUNWAY` turns a retirement date into a failing build 90 days before it matters.
 And `tool_fingerprint` hashes exactly what the model reads, because an MCP server can change its tool definitions after you approve them.
-Invariant Labs called this a *rug pull*, next to *tool poisoning*, where hidden instructions live inside a tool's description.[^11]
+Invariant Labs called this a _rug pull_, next to _tool poisoning_, where hidden instructions live inside a tool's description.[^11]
 A tool description is a prompt you did not write, served by a dependency that can update itself without a version bump.
 
 # Habit 2: Test Every Upgrade, Statistically
@@ -184,7 +186,7 @@ Dependency upgrades are safe because regression tests catch what breaks, and mod
 First, outputs vary between runs, so run every gold item several times and record a stable summary, such as "correct in at least 4 of 5 runs."
 Second, the average hides the damage.
 A snapshot that fixes 40 items and breaks 12 shows a net gain of 28, and it still ships 12 new failure modes.
-The literature calls these *negative flips*: items the old model got right and the new one gets wrong.[^12]
+The literature calls these _negative flips_: items the old model got right and the new one gets wrong.[^12]
 Downstream processes are built around what used to work, so regressions deserve more attention than fixes.
 
 The right statistic is paired: both versions see the same items, so only the items where they disagree carry information.
@@ -193,9 +195,8 @@ That is McNemar's test,[^13] and its exact version is a binomial test on the dis
 {% highlight python linenos %}
 from scipy.stats import binomtest
 
-
 def upgrade_gate(old_ok: dict[str, bool], new_ok: dict[str, bool], alpha: float = 0.05) -> dict:
-    """Paired comparison of two model versions on the same gold items.
+"""Paired comparison of two model versions on the same gold items.
 
     old_ok[item] is True if the current version handles the item correctly
     (for example, in at least 4 of 5 runs). Only items where the two versions
@@ -213,6 +214,7 @@ def upgrade_gate(old_ok: dict[str, bool], new_ok: dict[str, bool], alpha: float 
     else:
         decision = "pass"
     return {"decision": decision, "fixes": len(fixes), "regressions": regressions, "p_worse": p_worse}
+
 {% endhighlight %}
 
 With 40 fixes and 12 regressions, the gate does not reject, but it returns the 12 regressions by name for someone to review before promotion.
@@ -238,35 +240,35 @@ Here is the covenant pipeline's AI bill of materials (AI-BOM), which validates a
 
 {% highlight json linenos %}
 {
-  "bomFormat": "CycloneDX",
-  "specVersion": "1.7",
-  "serialNumber": "urn:uuid:8d1b6a52-7c3e-4f0a-9b1d-2e6f5a4c3b21",
-  "version": 7,
-  "metadata": {
-    "component": {"type": "application", "bom-ref": "app", "name": "covenant-monitor", "version": "3.2.0"}
-  },
-  "components": [
-    {
-      "type": "machine-learning-model", "bom-ref": "llm",
-      "supplier": {"name": "Provider A"}, "name": "model-x", "version": "2026-09-15",
-      "modelCard": {"modelParameters": {"task": "information extraction"}},
-      "externalReferences": [{"type": "model-card", "url": "https://provider-a.example/models/model-x-2026-09-15"}]
-    },
-    {
-      "type": "machine-learning-model", "bom-ref": "embedder",
-      "supplier": {"name": "Provider A"}, "name": "embed-v3", "version": "2026-05-01"
-    },
-    {
-      "type": "machine-learning-model", "bom-ref": "fallback",
-      "name": "open-model-y", "version": "4f1c3e0b8d6a52c1e0a7b9d3f2e1c4b5a6d7e8f9",
-      "hashes": [{"alg": "SHA-256", "content": "34f4f63c4db317a90d643423ba4c74ed448a35ae0ea5bf8a44a2006060fed339"}]
-    },
-    {
-      "type": "data", "bom-ref": "gold", "name": "covenant-gold-v7",
-      "data": [{"type": "dataset", "name": "covenant-gold-v7"}]
-    }
-  ],
-  "dependencies": [{"ref": "app", "dependsOn": ["llm", "embedder", "fallback", "gold"]}]
+"bomFormat": "CycloneDX",
+"specVersion": "1.7",
+"serialNumber": "urn:uuid:8d1b6a52-7c3e-4f0a-9b1d-2e6f5a4c3b21",
+"version": 7,
+"metadata": {
+"component": {"type": "application", "bom-ref": "app", "name": "covenant-monitor", "version": "3.2.0"}
+},
+"components": [
+{
+"type": "machine-learning-model", "bom-ref": "llm",
+"supplier": {"name": "Provider A"}, "name": "model-x", "version": "2026-09-15",
+"modelCard": {"modelParameters": {"task": "information extraction"}},
+"externalReferences": [{"type": "model-card", "url": "https://provider-a.example/models/model-x-2026-09-15"}]
+},
+{
+"type": "machine-learning-model", "bom-ref": "embedder",
+"supplier": {"name": "Provider A"}, "name": "embed-v3", "version": "2026-05-01"
+},
+{
+"type": "machine-learning-model", "bom-ref": "fallback",
+"name": "open-model-y", "version": "4f1c3e0b8d6a52c1e0a7b9d3f2e1c4b5a6d7e8f9",
+"hashes": [{"alg": "SHA-256", "content": "34f4f63c4db317a90d643423ba4c74ed448a35ae0ea5bf8a44a2006060fed339"}]
+},
+{
+"type": "data", "bom-ref": "gold", "name": "covenant-gold-v7",
+"data": [{"type": "dataset", "name": "covenant-gold-v7"}]
+}
+],
+"dependencies": [{"ref": "app", "dependsOn": ["llm", "embedder", "fallback", "gold"]}]
 }
 {% endhighlight %}
 
@@ -275,12 +277,12 @@ With one AI-BOM per release of every application, the Log4Shell question becomes
 
 {% highlight python linenos %}
 def who_uses(boms: list[dict], name: str, version: str) -> list[str]:
-    """The Log4Shell question, asked of every AI bill of materials we keep."""
-    return sorted(
-        bom["metadata"]["component"]["name"]
-        for bom in boms
-        if any(c.get("name") == name and c.get("version") == version for c in bom.get("components", []))
-    )
+"""The Log4Shell question, asked of every AI bill of materials we keep."""
+return sorted(
+bom["metadata"]["component"]["name"]
+for bom in boms
+if any(c.get("name") == name and c.get("version") == version for c in bom.get("components", []))
+)
 {% endhighlight %}
 
 Banks have a second reason: DORA requires a register of information on all contractual arrangements for ICT services from third-party providers.[^15]
@@ -313,7 +315,7 @@ Every classic software supply chain attack has an AI counterpart, as Figure 3 sh
   </figcaption>
 </figure>
 
-**Typosquatting** has a cousin called *slopsquatting*: code-generating models invent package names, and attackers register them.
+**Typosquatting** has a cousin called _slopsquatting_: code-generating models invent package names, and attackers register them.
 Across 576,000 code samples from 16 models, 19.7% of the referenced packages did not exist.[^18]
 
 **Abandoned names** are a classic hijacking target.
@@ -336,30 +338,29 @@ from huggingface_hub import snapshot_download
 from verify_lock import sha256_file
 
 PIN = {
-    "repo_id": "example-org/open-model-y",
-    "revision": "4f1c3e0b8d6a52c1e0a7b9d3f2e1c4b5a6d7e8f9",  # a commit SHA, never "main"
-    "sha256": {
-        "config.json": "e3a1c0d9...",
-        "model.safetensors": "51ab03e9...",
-        "tokenizer.json": "c9d2e4b1...",
-    },
+"repo_id": "example-org/open-model-y",
+"revision": "4f1c3e0b8d6a52c1e0a7b9d3f2e1c4b5a6d7e8f9", # a commit SHA, never "main"
+"sha256": {
+"config.json": "e3a1c0d9...",
+"model.safetensors": "51ab03e9...",
+"tokenizer.json": "c9d2e4b1...",
+},
 }
 
-
 def fetch_verified(pin: dict, cache_dir: str) -> Path:
-    local = Path(snapshot_download(
-        pin["repo_id"],
-        revision=pin["revision"],
-        cache_dir=cache_dir,
-        allow_patterns=["*.safetensors", "*.json"],  # no pickle-based weights
-    ))
-    files = {p.name for p in local.iterdir() if p.is_file()}
-    if files != set(pin["sha256"]):
-        raise RuntimeError(f"files differ from the pin: {sorted(files ^ set(pin['sha256']))}")
-    for name, expected in pin["sha256"].items():
-        if sha256_file(local / name) != expected:
-            raise RuntimeError(f"{name}: digest does not match the pin")
-    return local
+local = Path(snapshot_download(
+pin["repo_id"],
+revision=pin["revision"],
+cache_dir=cache_dir,
+allow_patterns=["*.safetensors", "*.json"], # no pickle-based weights
+))
+files = {p.name for p in local.iterdir() if p.is_file()}
+if files != set(pin["sha256"]):
+raise RuntimeError(f"files differ from the pin: {sorted(files ^ set(pin['sha256']))}")
+for name, expected in pin["sha256"].items():
+if sha256_file(local / name) != expected:
+raise RuntimeError(f"{name}: digest does not match the pin")
+return local
 {% endhighlight %}
 
 `revision` pins a commit SHA, which is Unit 42's first recommendation.
@@ -384,7 +385,7 @@ In practice, that means a thin provider abstraction, a fallback that passes the 
 Not every dependency is equally hard to leave:
 
 | Dependency      | What switching costs                                                    |
-|-----------------|-------------------------------------------------------------------------|
+| --------------- | ----------------------------------------------------------------------- |
 | Prompt          | Run the gate again                                                      |
 | LLM snapshot    | Run the gate again, and recheck calibration and thresholds              |
 | Tool server     | Retest the tool, and approve its new definition                         |
