@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Benchmarks vs. the Bank
+title: AI Benchmarks vs. Humans at The Bank
 subtitle: What AI agents can't do in investment banking yet
 tags: ai
 description: |
