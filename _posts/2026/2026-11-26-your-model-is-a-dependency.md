@@ -24,24 +24,24 @@ author: cesarsotovalero
 published: true
 ---
 
-In December 2021, a critical flaw in Log4j, a small Java logging library used almost everywhere, sent organizations around the world scrambling to answer one question: _where do we use it?_[^1]
+In December 2021, a critical flaw in [Log4j](https://github.com/apache/logging-log4j2), a small Java logging library used almost everywhere, sent organizations and financial institutions scrambling to answer one question: _where do we use it?_[^1]
 Teams with an inventory of their dependencies answered in hours, and everyone else started grepping (I wrote about it in [an earlier post](/blog/why-debloating-third-party-software)).
 
-Now ask the AI version: _which of our systems call which model, at which version, with which prompt, and with access to which tools?_
+Now ask the AI version of it: _which of our systems call which model, at which version, with which prompt, and with access to which tools?_
 In a 2026 benchmark of 26 systemically important banks, fewer than half had a centralized, tool-based AI inventory, and 46% had experienced an AI-related issue or incident in the previous twelve months.[^2]
 
 During [my PhD at KTH](/files/thesis/2023_debloating-java-dependencies_kth-phd-thesis_cesar-soto-valero.pdf), I studied how software dependencies bloat, break, and quietly turn into liabilities.[^3] [^4]
-This post makes a simple argument: a large language model is a dependency.
+This post makes a simple argument: **a large language model is a dependency**.
 It is the strangest one we have adopted (no source code, no semantic versioning, and a retirement date), but the software supply chain playbook applies to it almost line by line.
 
 <aside class="quote">
     <em>“You can pin a model’s name. You cannot pin the computation behind it.”</em>
 </aside>
 
-The running example is the covenant pipeline from [my post on reading financial documents](/blog/reading-financial-documents-with-ai), which extracts values like EBITDA and net debt from borrowers' quarterly reports.
-I'll cover what such a pipeline really depends on, six habits from the software supply chain (pin, test, inventory, debloat, verify, and exit) with code you can adapt, and why financial institutions should adopt them ASAP.
+I'll rely on the covenant pipeline from [my previous post on reading financial documents](/blog/reading-financial-documents-with-ai) as a running example, which extracts values like [EBITDA](https://sv.wikipedia.org/wiki/EBITDA) and[ net debt](https://www.investopedia.com/terms/n/netdebt.asp) from borrowers' quarterly reports.
+I'll cover what such a pipeline really depends on, six habits from the software supply chain (i.e., pin, test, inventory, debloat, verify, and exit) with code you can adapt, and why financial institutions should adopt them ASAP.
 
-**Update:** This post was featured in _TLDR AI_ [https://tldr.tech/ai/2026-11-27](https://tldr.tech/ai/2026-11-27), the biggest AI newsletter in the world with 1M+ readers!
+**Update:** This post was featured in [**TLDR AI here**](https://tldr.tech/ai/2026-11-27), the biggest AI newsletter in the world with 1M+ readers!
 
 <figure class="jb_picture">
   {% responsive_image width: "100%" border: "0px solid #808080" path: img/posts/2026/2026-11-26/rail-network-map.jpg alt: "Detail of the Stockholm rail network map, with metro, commuter rail, and light rail lines converging on T-Centralen" %}
@@ -63,25 +63,29 @@ As in any package manager, there are _direct_ dependencies, which you choose and
   </figcaption>
 </figure>
 
-This dependency misbehaves in ways a library never does.
+A model dependency misbehaves in ways a library never does.
 
-**The same name, a different model.**
+Here are three differences:
+
+1. **The same name, a different model.**
 Researchers who tracked GPT-4 found that its accuracy at identifying prime numbers fell from 84% in March 2023 to 51% in June 2023.[^5]
 Code that called the moving name got whichever version was current.
 
-**The same model, a different computation.**
+2. **The same model, a different computation.**
 Between August and early September 2025, three infrastructure bugs degraded some of Claude's responses: requests misrouted to servers configured for a longer context window, a TPU misconfiguration that corrupted output tokens, and a compiler bug in approximate top-k selection that could drop the most likely token.[^6]
 The weights never changed, and Anthropic's evaluations did not catch the degradation at first: a transitive dependency failed behind a model ID that stayed the same.
 
-**The same request, a different answer.**
+3. **The same request, a different answer.**
 Thinking Machines sent one prompt 1,000 times to an open model at temperature zero and got 80 distinct completions.[^7]
 The cause: the batch your request lands in depends on server load, and GPU kernels for matrix multiplication and attention do not produce bit-identical results across batch sizes.
-Batch-invariant kernels made all 1,000 completions identical, at about 1.6 times the runtime.
+Batch-invariant kernels made all 1,000 completions identical, at about 1.6× the runtime.
 
-With a hosted model, you can pin the name (and, if the provider guarantees it, the weights), but not the computation.
+In summary, with a hosted model, you can pin the name (and, if the provider guarantees it, the weights), but not the computation.
 Temperature zero is not a lockfile.
 And there is no semantic versioning for behavior: the API (JSON in, JSON out) almost never breaks, while the behavior on your task can change with any snapshot.
-Treat every model change as a major version.
+Therefore, treat every model change as a major version.
+
+The next sections will cover practical habits for managing model dependencies effectively.
 
 # Habit 1: Pin the Whole Closure
 
@@ -95,7 +99,6 @@ The pipeline's behavior depends on everything in Figure 1 that _can_ be pinned.
 Build systems like Nix call the full set of things a build depends on its _closure_, and that is the right unit here:
 
 {% highlight yaml linenos %}
-
 # ai-lock.yaml for covenant-monitor (hashes shortened)
 
 release: 3.2.0
@@ -125,7 +128,7 @@ tools: # only the tools this agent actually calls
   provider: self-hosted
   id: open-model-y
   revision: 4f1c3e0b8d6a... # a commit SHA on the model hub
-  {% endhighlight %}
+{% endhighlight %}
 
 Every line is a release lever, including the prompt, which teams rarely treat that way: in a study of 1,262 prompt changes across 243 open-source repositories, only 21.9% were documented in commit messages.[^10]
 
@@ -177,7 +180,7 @@ return problems
 The `catalog` is your own registry metadata (snapshot or alias, and the retirement date), built from the providers' model and deprecation pages.
 `MIN_RUNWAY` turns a retirement date into a failing build 90 days before it matters.
 And `tool_fingerprint` hashes exactly what the model reads, because an MCP server can change its tool definitions after you approve them.
-Invariant Labs called this a _rug pull_, next to _tool poisoning_, where hidden instructions live inside a tool's description.[^11]
+[Invariant Labs](https://invariantlabs.ai/) called this a _rug pull_, next to _tool poisoning_, where hidden instructions live inside a tool's description.[^11]
 A tool description is a prompt you did not write, served by a dependency that can update itself without a version bump.
 
 # Habit 2: Test Every Upgrade, Statistically
@@ -287,14 +290,14 @@ if any(c.get("name") == name and c.get("version") == version for c in bom.get("c
 
 Banks have a second reason: DORA requires a register of information on all contractual arrangements for ICT services from third-party providers.[^15]
 The register says which contracts you have, and the AI-BOM says which systems depend on what those contracts deliver.
-On the supplier side, since 2 August 2025, providers of general-purpose AI models on the EU market must give downstream providers documentation of the model's capabilities and limitations.[^16]
+On the supplier side, since 2nd August 2025, providers of general-purpose AI models on the EU market must give downstream providers documentation of the model's capabilities and limitations.[^16]
 Ask for it, version it, and link it from the AI-BOM (that is what the `model-card` reference is for).
 
 # Habit 4: Debloat the Agent
 
-My PhD research was about bloat.
+My PhD research was about software bloat.
 In the Maven ecosystem, we analyzed 723,444 dependency relationships and found that 75.1% of them were bloated: declared, but not needed to build or run the application.[^3]
-Bloat also grows over time, because projects add dependencies far more often than they remove them.[^4]
+Software dependency bloat grows over time, because projects add dependencies far more often than they remove them.[^4]
 
 Agents repeat the pattern with tools.
 Every connected tool's name, description, and schema goes into the model's context.
