@@ -91,11 +91,17 @@ jobs:
           install_from_cache() {
             [ "$CACHE_HIT" = "true" ] || return 1
             cd ~/apt-debs || return 1
-            # Only packages the image lacks, so a cached file never replaces a newer installed one.
-            local debs=() deb name
+            # Packages the image lacks or has older (a -dev package pins its runtime library to the
+            # exact same version), so a cached file never replaces a newer installed one.
+            local debs=() deb name installed
             for deb in ./*.deb; do
               name=$(dpkg-deb -f "$deb" Package) || return 1
-              [ "$(dpkg-query -W -f='${db:Status-Abbrev}' "$name" 2>/dev/null)" = "ii " ] || debs+=("$deb")
+              installed=$(dpkg-query -W -f='${db:Status-Abbrev}${Version}' "$name" 2>/dev/null) || installed=
+              if [ "${installed:0:3}" = "ii " ] &&
+                dpkg --compare-versions "${installed:3}" ge "$(dpkg-deb -f "$deb" Version)"; then
+                continue
+              fi
+              debs+=("$deb")
             done
             if [ "${#debs[@]}" -gt 0 ]; then
               # A second pass settles packages whose dependencies came later in the first one.
