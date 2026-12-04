@@ -9,22 +9,22 @@ keywords:
   - AI agents
   - Investment banking
   - AI benchmarks
-  - BankerToolBench
+  - BankerToolBenchu
   - Finance Agent benchmark
   - AI use cases
   - Evaluation sets
   - Agent washing
-image: /img/posts/2026/2026-12-02/humans-at-work-and-some-robots_squared.jpg
-share-img: /img/posts/2026/2026-12-02/humans-at-work-and-some-robots.jpg
+image: /img/posts/2026/2026-12-04/humans-at-work-and-some-robots_squared.jpg
+share-img: /img/posts/2026/2026-12-04/humans-at-work-and-some-robots.jpg
 show-avatar: false
 toc: true
 mathjax: true
-date: 2026/12/02
+date: 2026/12/04
 author: cesarsotovalero
 published: true
 ---
 
-In January 2025, Goldman Sachs CEO David Solomon said that AI could draft 95% of an IPO prospectus in a few minutes.[^1]
+In January 2025, Goldman Sachs CEO [David Solomon](https://sv.wikipedia.org/wiki/David_M._Solomon) said that AI could draft 95% of an IPO prospectus in a few minutes.[^1]
 His conclusion was the interesting part: _"The last 5% now matters because the rest is now a commodity."_
 
 Fifteen months later, a team at Handshake AI and McGill worked with 502 investment bankers to build a benchmark from the work junior bankers do, and graded nine frontier models on it.[^2]
@@ -36,15 +36,22 @@ Both statements are true, and this post is about the distance between them.
     <em>“Drafting got cheap. Client-ready didn’t.”</em>
 </aside>
 
-For context, I work on applied AI for investment banking, which means living in that distance.
+For context, [I currently work on applied AI for investment banking](https://www.linkedin.com/in/cesarsotovalero/), which means living in between the AI agents and the human decision makers.
 This post is my attempt at a sober map of it.
-I'll cover what the public benchmarks say AI can do now (and what they can't), why agents fail where they fail, a taxonomy of AI use cases with a test for telling suitable cases from vague promises, and how to build an internal evaluation set.
+
+I'll cover:
+
+- What the public benchmarks say AI can do now (and what they can't)
+- Why agents fail where they fail
+- A taxonomy of AI use cases with a test for telling suitable cases from vague promises
+- How to build an internal evaluation set
+
 The last part matters most, because the only benchmark that can tell you what works at your bank is one built from your own bank's work.
 
 <figure class="jb_picture">
-  {% responsive_image width: "100%" border: "0px solid #808080" path: img/posts/2026/2026-12-02/humans-at-work-and-some-robots.jpg alt: "Handwritten sign that reads: Humans (and some robots) at work" %}
+  {% responsive_image width: "100%" border: "0px solid #808080" path: img/posts/2026/2026-12-04/humans-at-work-and-some-robots.jpg alt: "Handwritten sign that reads: Humans (and some robots) at work" %}
   <figcaption class="stroke">
-   &#169; I took this picture from a note posted on one of my PhD lab's doors in 2018, before generative AI became widespread. "Humans (and some robots) at work." That's the honest order for AI in banking today: the robots draft, and the humans decide what's client-ready.
+   &#169; I took this picture from a note posted on one of my PhD lab's doors in 2018, before generative AI became widespread: "Humans (and some robots) at work." That's the honest order for AI in banking today: the robots draft, and the humans decide what's client-ready.
   </figcaption>
 </figure>
 
@@ -54,13 +61,13 @@ Three public benchmarks now come close enough to banking work to take seriously.
 The difference that matters between them is the _unit of work_: a question, a spreadsheet, or the full set of deliverables a deal team sends out (Figure 1).
 
 <figure class="jb_picture">
-  <img src="/img/posts/2026/2026-12-02/01-benchmark-ladder.drawio.svg" alt="Three public benchmarks ordered by unit of work. Finance Agent v2.1 (one question): best accuracy 69.5%, with the best score per category ranging from 93% for earnings analysis to 49% for precedent transactions. EMB v1.1 (one spreadsheet): best accuracy 77.4%, with scores from scratch of 90 for formulas, 80 for presentation, and 67 for the numbers. BankerToolBench (a deal deliverable set of model, deck, and memo, about 5 hours of banker time on average and up to 21): best rubric score 58.1 out of 100, 16% of tasks passed, 2% passed every critical criterion, and 0% rated sendable as-is by bankers." width="100%" style="border: 1px solid #808080;">
+  <img src="/img/posts/2026/2026-12-04/01-benchmark-ladder.drawio.svg" alt="Three public benchmarks ordered by unit of work. Finance Agent v2.1 (one question): best accuracy 69.5%, with the best score per category ranging from 93% for earnings analysis to 49% for precedent transactions. EMB v1.1 (one spreadsheet): best accuracy 77.4%, with scores from scratch of 90 for formulas, 80 for presentation, and 67 for the numbers. BankerToolBench (a deal deliverable set of model, deck, and memo, about 5 hours of banker time on average and up to 21): best rubric score 58.1 out of 100, 16% of tasks passed, 2% passed every critical criterion, and 0% rated sendable as-is by bankers." width="100%" style="border: 1px solid #808080;">
   <figcaption class="stroke">
     Figure 1. Three public benchmarks, ordered by the unit of work they grade. The scores aren't comparable across benchmarks, but the direction is clear: the closer the task gets to what a client receives, the lower the numbers.
   </figcaption>
 </figure>
 
-**Finance Agent v2.1**, from Vals AI, asks the kind of questions an entry-level analyst answers from public filings.[^3]
+[**Finance Agent v2.1**](https://www.vals.ai/benchmarks/fabv2-1), from Vals AI, asks the kind of questions an entry-level analyst answers from public filings.[^3]
 The agent gets six tools (EDGAR search, web search, page parsing, retrieval, a calculator, and price history) and two hours per task.
 A jury of three LLM judges scores each answer against weighted checks, and some checks are "dealbreakers" that zero out the score.
 As of the November 19 update, the leader is Claude Fable 5.2 at 69.47%, and the top five models are within two points of each other (the 67.85% that topped the board until recently now ranks third).
@@ -83,7 +90,7 @@ These are ceilings: each row shows the best model for that category, and no mode
 Reading and summarizing what a company disclosed is close to solved.
 Building something (a comps set, a model, a list of precedent transactions) is not.
 
-**EMB v1.1**, Vals' Excel Modeling Benchmark, moves from questions to spreadsheets: LBOs, DCFs, merger models, operating models, and comps spreads, built from a template or from scratch.[^4]
+[**EMB v1.1**](https://www.vals.ai/benchmarks/emb-v1-1), Vals' Excel Modeling Benchmark, moves from questions to spreadsheets: LBOs, DCFs, merger models, operating models, and comps spreads, built from a template or from scratch.[^4]
 The best model (Claude Fable 5.2 again) scores 77.38%.
 The part I'd show any managing director is the from-scratch breakdown: 90 for formulas, 80 for presentation, and 67 for the numbers themselves.
 Vals' explanation is that a formula can reference the right cells even when the values in those cells are wrong.
@@ -160,7 +167,7 @@ A seventh verb, _decide_, stays with the banker.
 Cross the verbs with four levels of readiness and you get Figure 2: _ready with checks_ (usable after a light, systematic check), _assisted_ (a first draft that a banker reworks), _not yet_ (end to end, it costs more to fix than to make), and _vague promise_ (there's no task to specify or measure).
 
 <figure class="jb_picture">
-  <img src="/img/posts/2026/2026-12-02/02-use-case-taxonomy.drawio.svg" alt="Matrix of AI use cases in investment banking. Rows are verbs: find, read, write, calculate, check, and assemble. Columns are readiness: ready with checks, assisted, not yet, and vague promise. Ready with checks: cited answers from filings, transcripts, and the deal archive, earnings summaries and clause extraction, meeting prep from approved facts, spreading financials into a house template, tie-outs and hard-code audits, house-style formatting and refreshing a deck from a locked model. Assisted: comps and precedent long-lists, data room first passes, first drafts of CIM sections and memos, comps tables and model roll-forwards, model review comments, and pitch book first drafts from an approved model. Not yet: the final precedent set unsupervised, diligence sign-off, anything sent to a client unreviewed, an LBO or merger model from scratch, final reviewer sign-off, and model, deck, and memo end to end. Vague promises: AI finds the next deal, AI that understands the client, AI writes the pitch, autonomous valuation, zero-error guarantee, and an agent runs the deal process. A bottom row says decisions stay with the banker." width="100%" style="border: 1px solid #808080;">
+  <img src="/img/posts/2026/2026-12-04/02-use-case-taxonomy.drawio.svg" alt="Matrix of AI use cases in investment banking. Rows are verbs: find, read, write, calculate, check, and assemble. Columns are readiness: ready with checks, assisted, not yet, and vague promise. Ready with checks: cited answers from filings, transcripts, and the deal archive, earnings summaries and clause extraction, meeting prep from approved facts, spreading financials into a house template, tie-outs and hard-code audits, house-style formatting and refreshing a deck from a locked model. Assisted: comps and precedent long-lists, data room first passes, first drafts of CIM sections and memos, comps tables and model roll-forwards, model review comments, and pitch book first drafts from an approved model. Not yet: the final precedent set unsupervised, diligence sign-off, anything sent to a client unreviewed, an LBO or merger model from scratch, final reviewer sign-off, and model, deck, and memo end to end. Vague promises: AI finds the next deal, AI that understands the client, AI writes the pitch, autonomous valuation, zero-error guarantee, and an agent runs the deal process. A bottom row says decisions stay with the banker." width="100%" style="border: 1px solid #808080;">
   <figcaption class="stroke">
     Figure 2. A taxonomy of AI use cases in investment banking: what the AI does (rows) against how ready it is today (columns). The workflow stage matters less than the verb, because every stage mixes easy and hard verbs.
   </figcaption>
@@ -197,7 +204,7 @@ More on spotting those below.
 
 The business case for any use case fits in one line:
 
-$$\text{time saved} = T_{\text{manual}} - \left(T_{\text{AI}} + T_{\text{review}} + p_{\text{miss}} \cdot C_{\text{miss}}\right)$$
+$$\text{T}_{\text{saved}} = T_{\text{manual}} - \left(T_{\text{AI}} + T_{\text{review}} + p_{\text{miss}} \cdot C_{\text{miss}}\right)$$
 
 Here $$T_{\text{manual}}$$ is the banker's time without AI, $$T_{\text{AI}}$$ is the time to run the agent, $$T_{\text{review}}$$ is the time to verify its output, and $$p_{\text{miss}} \cdot C_{\text{miss}}$$ is the expected cost of an error that gets past the review.
 Demos optimize the second term ("ten minutes instead of ten hours").
@@ -208,7 +215,7 @@ So the useful question isn't "can the AI do it?" but "how cheap is the check, an
 Figure 3 turns that question into four quadrants.
 
 <figure class="jb_picture">
-  <img src="/img/posts/2026/2026-12-02/03-triage-matrix.drawio.svg" alt="Two-by-two matrix. Horizontal axis: cost to verify the output, from cheap to expensive. Vertical axis: cost of an undetected error, from low to high. Cheap to verify and high error cost: automate the check, then use it (cited figures in client materials, tie-outs, model refreshes with a diff). Expensive to verify and high error cost: keep it human-led (valuation ranges, diligence sign-off, full deliverable sets, advice). Cheap to verify and low error cost: automate, then spot-check (meeting prep, internal search, company profiles). Expensive to verify and low error cost: use it as a draft, not an answer (buyer long-lists, first-draft CIM sections, idea generation). A dashed arrow from right to left reads make checking cheap. A side note says that a use case nobody can describe by its input, output, and check is a vague promise." width="100%" style="border: 1px solid #808080;">
+  <img src="/img/posts/2026/2026-12-04/03-triage-matrix.drawio.svg" alt="Two-by-two matrix. Horizontal axis: cost to verify the output, from cheap to expensive. Vertical axis: cost of an undetected error, from low to high. Cheap to verify and high error cost: automate the check, then use it (cited figures in client materials, tie-outs, model refreshes with a diff). Expensive to verify and high error cost: keep it human-led (valuation ranges, diligence sign-off, full deliverable sets, advice). Cheap to verify and low error cost: automate, then spot-check (meeting prep, internal search, company profiles). Expensive to verify and low error cost: use it as a draft, not an answer (buyer long-lists, first-draft CIM sections, idea generation). A dashed arrow from right to left reads make checking cheap. A side note says that a use case nobody can describe by its input, output, and check is a vague promise." width="100%" style="border: 1px solid #808080;">
   <figcaption class="stroke">
     Figure 3. Triage for AI use cases: how cheap the check is against how bad a miss is. Most of the engineering that makes AI useful in a bank moves work to the left, by making verification cheap.
   </figcaption>
@@ -267,7 +274,7 @@ Here's how I'd build one:
 6. **Keep it alive.** Retire tasks that every model passes, add new ones every quarter, and never hand the set to vendors (run their agents on it yourself).
 
 <figure class="jb_picture">
-  <img src="/img/posts/2026/2026-12-02/04-eval-task-card.drawio.svg" alt="An illustrative task card for an internal evaluation set: task IB-COMPS-014, version 3, pitching stage, verbs calculate and assemble. The instruction asks to refresh a trading comps page for a mid-cap industrial client. Inputs are a comps template, last quarter&#x27;s page, a peer list, and a market data snapshot locked to one date. The gold deliverable is prepared by one banker and reviewed by another. The rubric has three critical criteria graded by code (every multiple matches the snapshot, workbook and page show the same values, outputs are formulas and not hard-coded values) and three weighted criteria graded by a judge (calendarization, outlier flags, house style). The pass rule requires every critical criterion and a weighted score of at least 80%. A side panel shows grading in three layers: code checks on every attempt, an LLM judge calibrated against banker grades, and banker review on a sample, plus running each task five times per model version." width="100%" style="border: 1px solid #808080;">
+  <img src="/img/posts/2026/2026-12-04/04-eval-task-card.drawio.svg" alt="An illustrative task card for an internal evaluation set: task IB-COMPS-014, version 3, pitching stage, verbs calculate and assemble. The instruction asks to refresh a trading comps page for a mid-cap industrial client. Inputs are a comps template, last quarter&#x27;s page, a peer list, and a market data snapshot locked to one date. The gold deliverable is prepared by one banker and reviewed by another. The rubric has three critical criteria graded by code (every multiple matches the snapshot, workbook and page show the same values, outputs are formulas and not hard-coded values) and three weighted criteria graded by a judge (calendarization, outlier flags, house style). The pass rule requires every critical criterion and a weighted score of at least 80%. A side panel shows grading in three layers: code checks on every attempt, an LLM judge calibrated against banker grades, and banker review on a sample, plus running each task five times per model version." width="100%" style="border: 1px solid #808080;">
   <figcaption class="stroke">
     Figure 4. One task from an internal evaluation set (illustrative), and how each attempt is graded. Critical criteria are checked by code, the rest by a calibrated judge, and a sample by bankers.
   </figcaption>
