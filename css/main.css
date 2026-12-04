@@ -3733,10 +3733,11 @@ a.btn {
 }
 
 /* LaTeX */
-@media only screen and (max-width: 450px) {
-  mjx-math {
-    font-size: 50%;
-  }
+/* MathJax 3 can't line-break, so wide equations scroll in place (!important beats its inline min-width; overflow-y avoids a stray scrollbar) */
+mjx-container[display="true"] {
+  min-width: 0 !important;
+  overflow-x: auto;
+  overflow-y: hidden;
 }
 
 /*using numbers instead of bullets for listing*/
