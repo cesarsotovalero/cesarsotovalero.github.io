@@ -115,34 +115,31 @@ Agents are good at units of work that are short, bounded, and easy to check, and
 # Why the Gap Is Where It Is
 
 BankerToolBench breaks down the failures in GPT-5.4's runs: 41% come from code and formula generation, 27% from reasoning and logic, 18% from retrieval and persistence, and 13% from grounding and fabrication.[^2]
-Behind those categories, I see five reasons.
 
-**Long tasks compound small errors.**
-METR measures the length of tasks (in human time) that agents can complete, and that horizon has doubled roughly every seven months since 2019.[^8]
-But the headline horizon is where agents succeed _half_ of the time, and the horizon at 80% reliability is about five times shorter.
-METR also warns that its tasks are mostly software engineering, and that a long horizon doesn't mean an agent can do that much of a high-context professional's daily work.[^9]
-A banking deliverable chains dozens of dependent steps, and reliability multiplies: 50 steps that are each 99% right give a chain that's right only about 60% of the time ($$0.99^{50} \approx 0.61$$).
-That's why a 16% pass rate on five-hour tasks doesn't contradict a 93% on earnings questions.
+Behind those categories, I see five reasons:
 
-**Nothing keeps the artifacts consistent.**
+1. **Long tasks compound small errors.** METR measures the length of tasks (in human time) that agents can complete, and that horizon has doubled roughly every seven months since 2019.[^8]
+But the headline horizon is where agents succeed _half_ of the time, and the horizon at 80% reliability is about five times shorter. METR also warns that its tasks are mostly software engineering, and that a long horizon doesn't mean an agent can do that much of a high-context professional's daily work.[^9] A banking deliverable chains dozens of dependent steps, and reliability multiplies: 50 steps that are each 99% right give a chain that's right only about 60% of the time ($$0.99^{50} \approx 0.61$$). That's why a 16% pass rate on five-hour tasks doesn't contradict a 93% on earnings questions.
+
+2. **Nothing keeps the artifacts consistent.**
 The most telling failure in the BankerToolBench paper isn't exotic.
 In a generated CIM, the same metric appears on two consecutive slides with conflicting values: revenue of USD 189.5bn in the key stats panel and USD 201.0bn in the financial statistics table.[^2]
 Bankers call the fix _tick and tie_: every number in a deck is traced back to the model before anything leaves the building, and it's one of the first habits a junior analyst learns.
 When an agent writes the model, the deck, and the memo in separate steps, each step can restate a number differently, and nothing forces them to share one source of truth.
 Better models make this rarer, not impossible, so the fix belongs in the workflow.
 
-**Spreadsheets full of typed-in numbers.**
+3. **Spreadsheets full of typed-in numbers.**
 In banking, a model that isn't formula-driven isn't a model: you can't flex an assumption, run a sensitivity, or audit where a number came from.
 BankerToolBench found that most key values in Claude Opus 4.6's spreadsheets were hard-coded rather than formula-backed (Opus 4.5 had the same problem), which cost both models heavily on the rubrics.[^2]
 EMB shows the mirror image: formulas wired to the right cells that still produce wrong numbers.
 Both failures look fine in a screenshot, which is exactly why demos don't catch them.
 
-**House standards nobody wrote down.**
+4. **House standards nobody wrote down.**
 Every bank has conventions that live in people's heads and in last year's decks: how to calendarize fiscal years, which adjustments go into EBITDA, which multiples to show, how to footnote a source, and what blue and black font mean in a model.
 Benchmarks grade against generic rubrics, and your managing director grades against yours.
 Even the public version of one of these skills, the adjustments category in Finance Agent, tops out at 74.7%.
 
-**Data and judgment live outside the benchmark.**
+5. **Data and judgment live outside the benchmark.**
 Benchmarks use public filings and the open web.
 Real deliverables use licensed market data, internal deal archives, and non-public information behind information barriers, so an agent at your bank has different tools, permissions, and ways to fail.
 And some of the work is judgment that no rubric fully captures: which companies belong in the comps set, which deals count as precedents, what the valuation range should be, and which buyers to call first.
