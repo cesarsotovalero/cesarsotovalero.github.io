@@ -33,7 +33,7 @@ The best one failed nearly half of the rubric criteria, and the bankers rated no
 Both statements are true, and this post is about the distance between them.
 
 <aside class="quote">
-    <em>“Drafting got cheap. Client-ready didn’t.”</em>
+    <em>“Drafting got cheaper, client-ready didn’t.”</em>
 </aside>
 
 For context, [I currently work on applied AI for investment banking](https://www.linkedin.com/in/cesarsotovalero/), which means living in between the AI agents and the human decision makers.
