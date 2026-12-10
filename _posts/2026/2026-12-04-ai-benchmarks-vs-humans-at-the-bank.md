@@ -153,12 +153,18 @@ Execution includes reading a data room (feasible today) and producing the CIM, t
 
 A better axis is the _verb_, meaning what the AI actually does:
 
-- _Find_: search and retrieve filings, transcripts, and past deal materials.
-- _Read_: extract and summarize.
-- _Write_: draft text.
-- _Calculate_: spread financials and build or update models.
-- _Check_: review, tie out, and audit.
-- _Assemble_: combine pieces into a deliverable.
+```mermaid
+%%{init: {'theme':'base'}}%%
+flowchart TB;
+
+F["Find: search and retrieve filings, transcripts, and past deal materials"] --> R["Read: extract and summarize"]
+R --> W["Write: draft text"]
+W --> C["Calculate: spread financials and build or update models"]
+C --> K["Check: review, tie out, and audit"]
+K --> A["Assemble: combine pieces into a deliverable"]
+A --> D["Decide (the banker)"]
+style D fill:#ffe200,stroke:#333,stroke-width:2px
+```
 
 A seventh verb, _decide_, stays with the banker.
 Cross the verbs with four levels of readiness and you get Figure 2: _ready with checks_ (usable after a light, systematic check), _assisted_ (a first draft that a banker reworks), _not yet_ (end to end, it costs more to fix than to make), and _vague promise_ (there's no task to specify or measure).
