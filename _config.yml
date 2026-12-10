@@ -208,6 +208,15 @@ exclude:
   - chore
   - scripts
   - run_jekyll.ps1
+  # Pages rejects sites over 1 GB: keep design sources and files no page links to out of the build.
+  - "img/**/*.psd"
+  - files/talks/2026_the-promise-of-trustworthy-ai_voxxed-days-zurich_cesar-soto-valero.pptx
+  - files/talks/2021_depclean-automatically-revealing-bloated-software-dependencies-in-maven-projects_fosdem_cesar-soto-valero.pptx
+  - files/talks/2021_depclean-automatically-revealing-bloated-software-dependencies-in-maven-projects_fosdem_cesar-soto-valero.pdf
+  - files/talks/2021_automated-software-debloat_kth-50-percent-seminar_cesar-soto-valero.pptx
+  - files/talks/2022_automatic-software-debloating_kth-80-percent-seminar_cesar-soto-valero.pptx
+  - files/talks/2026_stop-stuffing-your-llms-context-window_ai-fokus_cesar-soto-valero.pptx
+  - files/talks/2026_my-bank-meets-ai-smarter-decisions-beyond-fancier-spreadsheets_ai-fokus_cesar-soto-valero.pptx
 
 plugins:
   - jekyll-feed
