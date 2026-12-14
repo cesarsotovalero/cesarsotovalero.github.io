@@ -1,6 +1,6 @@
 {
   "kind": "youtube#channelListResponse",
-  "etag": "WdFzF5qAGDG5g13WfBMsdujJxNw",
+  "etag": "OqT5bq401pkb7KlbhHfGCwG6UO8",
   "pageInfo": {
     "totalResults": 1,
     "resultsPerPage": 5
@@ -8,7 +8,7 @@
   "items": [
     {
       "kind": "youtube#channel",
-      "etag": "NYWqo5cwrhOpX0qnypQQMa516O8",
+      "etag": "YE81JATItthGM537S3GEITKtSE8",
       "id": "UCR4rI98w6-MqYoCS6jR9LGg",
       "snippet": {
         "title": "César Soto Valero",
@@ -40,10 +40,10 @@
         "country": "SE"
       },
       "statistics": {
-        "viewCount": "45870",
-        "subscriberCount": "675",
+        "viewCount": "47852",
+        "subscriberCount": "680",
         "hiddenSubscriberCount": false,
-        "videoCount": "69"
+        "videoCount": "72"
       }
     }
   ]
