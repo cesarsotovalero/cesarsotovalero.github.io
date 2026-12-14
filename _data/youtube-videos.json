@@ -1,7 +1,253 @@
 [
   {
     "kind": "youtube#video",
-    "etag": "B69ju-Dj0HlDbw49W_ivBn0apkc",
+    "etag": "1OJeqw7BBDWVsOgzl-WxfJOcom8",
+    "id": "jM9t0Tku-OA",
+    "snippet": {
+      "publishedAt": "2026-12-13T10:51:38Z",
+      "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
+      "title": "Why 'Will AI Take My Job?' Is The Wrong Question",
+      "description": "AI code generation is delivering massive productivity gains, yet it often produces buggy and insecure code. This paradox is causing anxiety for developers everywhere, but it also signals an inevitable shift in the industry. To understand why this is happening, we must see AI not as a replacement for developers, but as the next logical step in the history of programming abstraction—a tool that changes the nature of the job itself.\n\nThis video covers:\n→ Why AI is the logical continuation of a 70-year trend in programming abstraction.\n→ The economic and technical feedback loop that makes mass AI adoption inevitable.\n→ A concrete example of a human-AI partnership for developing a new feature.\n→ The primary risks of over-reliance on AI, including skill atrophy and code homogeneity.\n→ Which skills—like system design and critical validation—are now more valuable than ever.\n\nThis video is for software engineers and developers who are concerned about the impact of AI on their careers and want to understand how to adapt and thrive in the new era of software development.\n\n✨ 𝗦𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 for practical insights on AI and software engineering that go beyond the hype:\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n#SoftwareEngineering #AI #Programming #FutureOfCode #Developer #TechTrends #LLM #CodeGeneration #SoftwareDevelopment\n\nChapters:\n0:00 Introduction\n1:13 The Abstraction Ladder\n3:02 The NEW RULES of the GAME\n6:08 Example\n8:44 The RISKS of Over-reliance\n10:49 The REAL JOB: Architect, Critic, and Validator\n11:55 Closing\n\nSources:\n• medium.com https://medium.com/@sreekanthpyatagouda/the-evolution-of-programming-languages-from-punch-cards-to-modern-code-afa752a6b4ae\n• Donovan (2025), Quantum Zeitgeist https://quantumzeitgeist.com/from-punch-cards-to-python-the-evolution-of-programming-languages/\n• Peng et al. (2023), Microsoft Research https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/\n• Learn · Property-based and metamorphic testing · Notedra, Notedra https://notedra.com/software-engineering/CSE13B_property_testing/learn\n• Editorial (2026), Make Tech Easier Editorial https://maketecheasier.com/a-65-year-old-programming-language-called-cobol-still-quietly-processes-over-3-trillion-in-banking-transactions-every-single-day-and-because-the-original-engineers-are-rapidly-retiring-ban/\n• Claude Code by Anthropic | AI coding agent and assistant, Anthropic https://claude.com/product/claude-code\n\nB-roll:\n• Video by Attila Pergel on Pexels\n• Video by RDNE Stock project on Pexels\n• Video by Jakub Zerdzicki on Pexels\n• Video by ALL IZ Well on Pexels",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/jM9t0Tku-OA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/jM9t0Tku-OA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/jM9t0Tku-OA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/jM9t0Tku-OA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/jM9t0Tku-OA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/jM9t0Tku-OA/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      },
+      "channelTitle": "César Soto Valero",
+      "tags": [
+        "ai code generation",
+        "ai in software",
+        "ai programming",
+        "developer productivity",
+        "end of programming",
+        "future of programming",
+        "github copilot",
+        "job automation",
+        "llm",
+        "software development",
+        "software engineering",
+        "system design",
+        "tech trends"
+      ],
+      "categoryId": "28",
+      "liveBroadcastContent": "none",
+      "defaultLanguage": "en",
+      "localized": {
+        "title": "Why 'Will AI Take My Job?' Is The Wrong Question",
+        "description": "AI code generation is delivering massive productivity gains, yet it often produces buggy and insecure code. This paradox is causing anxiety for developers everywhere, but it also signals an inevitable shift in the industry. To understand why this is happening, we must see AI not as a replacement for developers, but as the next logical step in the history of programming abstraction—a tool that changes the nature of the job itself.\n\nThis video covers:\n→ Why AI is the logical continuation of a 70-year trend in programming abstraction.\n→ The economic and technical feedback loop that makes mass AI adoption inevitable.\n→ A concrete example of a human-AI partnership for developing a new feature.\n→ The primary risks of over-reliance on AI, including skill atrophy and code homogeneity.\n→ Which skills—like system design and critical validation—are now more valuable than ever.\n\nThis video is for software engineers and developers who are concerned about the impact of AI on their careers and want to understand how to adapt and thrive in the new era of software development.\n\n✨ 𝗦𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 for practical insights on AI and software engineering that go beyond the hype:\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n#SoftwareEngineering #AI #Programming #FutureOfCode #Developer #TechTrends #LLM #CodeGeneration #SoftwareDevelopment\n\nChapters:\n0:00 Introduction\n1:13 The Abstraction Ladder\n3:02 The NEW RULES of the GAME\n6:08 Example\n8:44 The RISKS of Over-reliance\n10:49 The REAL JOB: Architect, Critic, and Validator\n11:55 Closing\n\nSources:\n• medium.com https://medium.com/@sreekanthpyatagouda/the-evolution-of-programming-languages-from-punch-cards-to-modern-code-afa752a6b4ae\n• Donovan (2025), Quantum Zeitgeist https://quantumzeitgeist.com/from-punch-cards-to-python-the-evolution-of-programming-languages/\n• Peng et al. (2023), Microsoft Research https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/\n• Learn · Property-based and metamorphic testing · Notedra, Notedra https://notedra.com/software-engineering/CSE13B_property_testing/learn\n• Editorial (2026), Make Tech Easier Editorial https://maketecheasier.com/a-65-year-old-programming-language-called-cobol-still-quietly-processes-over-3-trillion-in-banking-transactions-every-single-day-and-because-the-original-engineers-are-rapidly-retiring-ban/\n• Claude Code by Anthropic | AI coding agent and assistant, Anthropic https://claude.com/product/claude-code\n\nB-roll:\n• Video by Attila Pergel on Pexels\n• Video by RDNE Stock project on Pexels\n• Video by Jakub Zerdzicki on Pexels\n• Video by ALL IZ Well on Pexels"
+      },
+      "defaultAudioLanguage": "en"
+    },
+    "contentDetails": {
+      "duration": "PT13M17S",
+      "dimension": "2d",
+      "definition": "hd",
+      "caption": "true",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "statistics": {
+      "viewCount": "42",
+      "likeCount": "1",
+      "favoriteCount": "0",
+      "commentCount": "1"
+    }
+  },
+  {
+    "kind": "youtube#video",
+    "etag": "S6ekn4FjoxSK7oZkCu-iSDqqico",
+    "id": "DyhxEchY0JQ",
+    "snippet": {
+      "publishedAt": "2026-12-12T09:48:39Z",
+      "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
+      "title": "Why Senior Devs Build Software 'Backwards'",
+      "description": "Discover the top-down software design method for building complex systems that senior engineers use to avoid common architectural traps and premature optimization.\n\nTrying to build a large software project from the ground up often creates a brittle, unmanageable system. This video explains a counter-intuitive but powerful framework for building complex software that starts with the code you WISH you had, ensuring you build the right components, layer by layer.\n\nThis video covers:\n→ Why starting with foundational code (bottom-up) is a trap that creates inflexible APIs.\n→ The \"wishful thinking\" method: writing your ideal top-level code first.\n→ How to use stubs and mocks to create a runnable system from an incomplete codebase.\n→ A pattern for layering system components to hide complexity and enable parallel work.\n\nThis video is for senior software engineers and architects who are designing complex systems and want a practical framework for managing dependencies and avoiding costly rewrites.\n\n✨ 𝗦𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 for practical insights on AI and software engineering that go beyond the hype:\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n#SoftwareArchitecture #SystemDesign #SoftwareEngineering #Programming #CleanCode #Developer #Tech #Coding\n\nChapters:\n0:00 Introduction\n1:06 The Bottom-up TRAP\n3:48 Wishful Thinking: The Top-down Approach\n5:34 Building DOWN WITH STUBS and Layers\n8:08 Scaling the Method: Teams, Tests, and Reality\n10:22 Closing\n\nSources:\n[1] Difference between Bottom-Up Model and Top-Down Model -… (2019), GeeksforGeeks https://www.geeksforgeeks.org/system-design/difference-between-bottom-up-model-and-top-down-model/\n[2] Bottom Up Approach | PrepInsta (2019), Prepinsta Technologies Private Limited https://prepinsta.com/software-engineering/bottom-up-approach/\n[3] Walsh, wal.sh https://wal.sh/research/imaginary-programming/\n[4] Team (2026), Astaqc Consulting https://www.astaqc.com/software-testing-blog/mock-stub-fake-test-doubles-2026-when-to-use\n[5] medium.com, abdulahd1996.medium.com https://abdulahd1996.medium.com/test-doubles-part-1-understanding-fakes-ea69061075b2\n[6] API-First Architecture Explained (2026), VickyBytes https://vickybytes.com/blog/api-first-architecture-explained\n[7] Ganguly (2025), DEV Community https://dev.to/shubhojeet2001/the-api-contract-why-an-api-first-architecture-is-non-negotiable-for-modern-software-17i4\n[8] Dutta & Academy (2026), QASkills.sh https://qaskills.sh/blog/stub-mock-spy-fake-test-doubles-explained\n[9] Abrar (2026), Drizz https://www.drizz.dev/post/unit-test-mocks-vs-real-objects-when-to-fake-it-and-when-not-to\n\nB-roll:\nVideo by Azhaan Bashmil on Pexels\nVideo by cipnt on Pixabay\nVideo by Sururi Ballıdağ Director on Pexels",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/DyhxEchY0JQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/DyhxEchY0JQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/DyhxEchY0JQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/DyhxEchY0JQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/DyhxEchY0JQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/DyhxEchY0JQ/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      },
+      "channelTitle": "César Soto Valero",
+      "tags": [
+        "API design",
+        "architectural patterns",
+        "bottom-up design",
+        "clean architecture",
+        "code structure",
+        "complex software",
+        "senior engineer",
+        "software architecture",
+        "software engineering",
+        "stubbing",
+        "system design",
+        "top-down design"
+      ],
+      "categoryId": "28",
+      "liveBroadcastContent": "none",
+      "defaultLanguage": "en",
+      "localized": {
+        "title": "Why Senior Devs Build Software 'Backwards'",
+        "description": "Discover the top-down software design method for building complex systems that senior engineers use to avoid common architectural traps and premature optimization.\n\nTrying to build a large software project from the ground up often creates a brittle, unmanageable system. This video explains a counter-intuitive but powerful framework for building complex software that starts with the code you WISH you had, ensuring you build the right components, layer by layer.\n\nThis video covers:\n→ Why starting with foundational code (bottom-up) is a trap that creates inflexible APIs.\n→ The \"wishful thinking\" method: writing your ideal top-level code first.\n→ How to use stubs and mocks to create a runnable system from an incomplete codebase.\n→ A pattern for layering system components to hide complexity and enable parallel work.\n\nThis video is for senior software engineers and architects who are designing complex systems and want a practical framework for managing dependencies and avoiding costly rewrites.\n\n✨ 𝗦𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 for practical insights on AI and software engineering that go beyond the hype:\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n#SoftwareArchitecture #SystemDesign #SoftwareEngineering #Programming #CleanCode #Developer #Tech #Coding\n\nChapters:\n0:00 Introduction\n1:06 The Bottom-up TRAP\n3:48 Wishful Thinking: The Top-down Approach\n5:34 Building DOWN WITH STUBS and Layers\n8:08 Scaling the Method: Teams, Tests, and Reality\n10:22 Closing\n\nSources:\n[1] Difference between Bottom-Up Model and Top-Down Model -… (2019), GeeksforGeeks https://www.geeksforgeeks.org/system-design/difference-between-bottom-up-model-and-top-down-model/\n[2] Bottom Up Approach | PrepInsta (2019), Prepinsta Technologies Private Limited https://prepinsta.com/software-engineering/bottom-up-approach/\n[3] Walsh, wal.sh https://wal.sh/research/imaginary-programming/\n[4] Team (2026), Astaqc Consulting https://www.astaqc.com/software-testing-blog/mock-stub-fake-test-doubles-2026-when-to-use\n[5] medium.com, abdulahd1996.medium.com https://abdulahd1996.medium.com/test-doubles-part-1-understanding-fakes-ea69061075b2\n[6] API-First Architecture Explained (2026), VickyBytes https://vickybytes.com/blog/api-first-architecture-explained\n[7] Ganguly (2025), DEV Community https://dev.to/shubhojeet2001/the-api-contract-why-an-api-first-architecture-is-non-negotiable-for-modern-software-17i4\n[8] Dutta & Academy (2026), QASkills.sh https://qaskills.sh/blog/stub-mock-spy-fake-test-doubles-explained\n[9] Abrar (2026), Drizz https://www.drizz.dev/post/unit-test-mocks-vs-real-objects-when-to-fake-it-and-when-not-to\n\nB-roll:\nVideo by Azhaan Bashmil on Pexels\nVideo by cipnt on Pixabay\nVideo by Sururi Ballıdağ Director on Pexels"
+      },
+      "defaultAudioLanguage": "en"
+    },
+    "contentDetails": {
+      "duration": "PT11M41S",
+      "dimension": "2d",
+      "definition": "hd",
+      "caption": "true",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "statistics": {
+      "viewCount": "223",
+      "likeCount": "3",
+      "favoriteCount": "0",
+      "commentCount": "0"
+    }
+  },
+  {
+    "kind": "youtube#video",
+    "etag": "1x8zCpJ1J0VLXZQimDRPlEM4DeA",
+    "id": "70ewfCTVFmY",
+    "snippet": {
+      "publishedAt": "2026-12-07T13:10:03Z",
+      "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
+      "title": "The AI Productivity Paradox: Why Faster Feels Worse",
+      "description": "A 2026 study reveals that 84% of software engineers feel more productive with AI, yet the number who say their work experience got worse nearly doubled. This is the productivity-experience paradox, and the data points to one clear culprit: \"flow state\".\n\nThis video covers:\n✅ Why feeling productive and feeling good about your work have decoupled.\n✅ The 3 dimensions of developer experience (feedback loops, cognitive load, flow state), and which one AI hurts the most.\n✅ \"Junk flow\": why the prompt-evaluate-correct loop feels like flow, but isn't.\n✅ Internal vs. external goods, and how AI can drain the satisfaction of the craft.\n✅ How to notice junk flow in your own work.\n\nThis video is for software engineers and engineering leaders who use AI coding assistants and want to understand what they are doing to the craft.\n\n📖 Source: \"The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study\" (arXiv 2605.23135): https://arxiv.org/html/2605.23135v1\n\n👍 Subscribe (if you liked it) 👇\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n⏱️ Timeline\n0:00 Intro\n1:33 Measuring the feeling\n4:14 The great decoupling\n7:56 Junk flow & the AI vampire\n11:10 Closing\n\n#AI #DeveloperExperience #SoftwareEngineering #DevEx #FlowState #AICoding #DeveloperProductivity #SoftwareDevelopment",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/70ewfCTVFmY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/70ewfCTVFmY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/70ewfCTVFmY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/70ewfCTVFmY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/70ewfCTVFmY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/70ewfCTVFmY/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      },
+      "channelTitle": "César Soto Valero",
+      "tags": [
+        "AI coding assistants",
+        "developer experience",
+        "DevEx",
+        "developer productivity",
+        "flow state",
+        "junk flow",
+        "AI vampire",
+        "productivity paradox",
+        "software engineering",
+        "AI for developers",
+        "cognitive load",
+        "developer happiness",
+        "software development",
+        "AI and programmers"
+      ],
+      "categoryId": "28",
+      "liveBroadcastContent": "none",
+      "defaultLanguage": "en",
+      "localized": {
+        "title": "The AI Productivity Paradox: Why Faster Feels Worse",
+        "description": "A 2026 study reveals that 84% of software engineers feel more productive with AI, yet the number who say their work experience got worse nearly doubled. This is the productivity-experience paradox, and the data points to one clear culprit: \"flow state\".\n\nThis video covers:\n✅ Why feeling productive and feeling good about your work have decoupled.\n✅ The 3 dimensions of developer experience (feedback loops, cognitive load, flow state), and which one AI hurts the most.\n✅ \"Junk flow\": why the prompt-evaluate-correct loop feels like flow, but isn't.\n✅ Internal vs. external goods, and how AI can drain the satisfaction of the craft.\n✅ How to notice junk flow in your own work.\n\nThis video is for software engineers and engineering leaders who use AI coding assistants and want to understand what they are doing to the craft.\n\n📖 Source: \"The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study\" (arXiv 2605.23135): https://arxiv.org/html/2605.23135v1\n\n👍 Subscribe (if you liked it) 👇\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n⏱️ Timeline\n0:00 Intro\n1:33 Measuring the feeling\n4:14 The great decoupling\n7:56 Junk flow & the AI vampire\n11:10 Closing\n\n#AI #DeveloperExperience #SoftwareEngineering #DevEx #FlowState #AICoding #DeveloperProductivity #SoftwareDevelopment"
+      },
+      "defaultAudioLanguage": "en"
+    },
+    "contentDetails": {
+      "duration": "PT13M25S",
+      "dimension": "2d",
+      "definition": "hd",
+      "caption": "true",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "statistics": {
+      "viewCount": "230",
+      "likeCount": "4",
+      "favoriteCount": "0",
+      "commentCount": "2"
+    }
+  },
+  {
+    "kind": "youtube#video",
+    "etag": "slQYSch_nGmtdT_Mpb_K-0F8EAU",
     "id": "CETi7pkEiDk",
     "snippet": {
       "publishedAt": "2026-12-06T09:21:20Z",
@@ -36,8 +282,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/CETi7pkEiDk/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -60,15 +306,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "164",
-      "likeCount": "3",
+      "viewCount": "573",
+      "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "1"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "xAocLO5GzY0IGKLG-Tlzy5EXz8s",
+    "etag": "1ku7OlmEh_PXbUWQYvtjBAJS7Lw",
     "id": "hVw8Od02adM",
     "snippet": {
       "publishedAt": "2026-12-06T08:56:29Z",
@@ -103,8 +349,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/hVw8Od02adM/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -127,15 +373,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "207",
-      "likeCount": "7",
+      "viewCount": "250",
+      "likeCount": "9",
       "favoriteCount": "0",
       "commentCount": "1"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "aCJDtmpc2OwEEXl0ujAtn4nqpnU",
+    "etag": "QoFR1dvRy7iS39J0m9NYwCZRwLo",
     "id": "GOGs4z0X0AA",
     "snippet": {
       "publishedAt": "2026-12-06T08:43:06Z",
@@ -170,8 +416,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/GOGs4z0X0AA/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -194,15 +440,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "64",
-      "likeCount": "2",
+      "viewCount": "87",
+      "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "IQUM4kmhvab7HTY5LqQpY1m3d8E",
+    "etag": "KdrjRnjCFk0winucWKFdV4_0sWY",
     "id": "N-pwTBPjAvs",
     "snippet": {
       "publishedAt": "2026-12-05T21:05:11Z",
@@ -237,8 +483,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/N-pwTBPjAvs/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -261,7 +507,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "33",
+      "viewCount": "54",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -269,7 +515,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "qMIzYf7ZhQu-sAJu76YUnaZCPMM",
+    "etag": "Yl34Vs8wt8JpsWS2Juk8KeFDG9Y",
     "id": "MSlRpcKbYfA",
     "snippet": {
       "publishedAt": "2026-12-05T21:02:47Z",
@@ -304,8 +550,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/MSlRpcKbYfA/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -328,7 +574,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "28",
+      "viewCount": "37",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -336,7 +582,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "UZfi29XHV5zgQKl6DrW_TD-fJ3o",
+    "etag": "kxlzxy16o4sYxGZvaxIcZqdslkM",
     "id": "i0ZzlXjDRw8",
     "snippet": {
       "publishedAt": "2026-12-05T20:59:57Z",
@@ -371,8 +617,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/i0ZzlXjDRw8/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -395,7 +641,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "161",
+      "viewCount": "219",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -403,7 +649,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "mz11VDiHhSPMWCQx5Gz2CpwPiX0",
+    "etag": "2AkgwFVl6zmyouswWYcCURg0zXo",
     "id": "l5svfAyzNYU",
     "snippet": {
       "publishedAt": "2026-12-05T20:58:10Z",
@@ -438,8 +684,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/l5svfAyzNYU/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -470,7 +716,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "ID1OJtO1CDdnGBpT-nVHWB9hPLY",
+    "etag": "p8prDIjG3ZVLbUyjejN4mrQEBvc",
     "id": "96vLXflJjlY",
     "snippet": {
       "publishedAt": "2026-12-05T20:56:29Z",
@@ -505,8 +751,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/96vLXflJjlY/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -529,7 +775,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "47",
+      "viewCount": "63",
       "likeCount": "2",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -537,7 +783,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "VXJZGZe2teXpi7We0wUrK-pSPhU",
+    "etag": "DwzBu_dvlJylQd9IjTOWRttHulg",
     "id": "6QDBi09WwBE",
     "snippet": {
       "publishedAt": "2026-12-05T20:54:34Z",
@@ -572,8 +818,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/6QDBi09WwBE/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -596,15 +842,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1042",
-      "likeCount": "7",
+      "viewCount": "1195",
+      "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "2"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "Mh89XYej_cjjpzK_6INum7dG0ko",
+    "etag": "A4mm2oVXuGErG6Xm3csNV1ce6F8",
     "id": "cjxHTdyDXiI",
     "snippet": {
       "publishedAt": "2026-12-05T20:54:07Z",
@@ -639,8 +885,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/cjxHTdyDXiI/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -663,7 +909,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "126",
+      "viewCount": "128",
       "likeCount": "2",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -671,7 +917,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "6rdVr5ZmZV3_t_cVQ0djHKZa0Ww",
+    "etag": "EZsp5sQW0bJeMNvYS2ITKe8SXEU",
     "id": "1ncyy4wiGwI",
     "snippet": {
       "publishedAt": "2026-12-05T20:52:05Z",
@@ -706,8 +952,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/1ncyy4wiGwI/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -730,7 +976,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "24",
+      "viewCount": "37",
       "likeCount": "0",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -738,7 +984,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "XBFulu4ch7DO3GOZ0zIialRSmNc",
+    "etag": "VittRhbjA7IJ9wlQ3uXxLQVT-ng",
     "id": "p3oYUOcYzWs",
     "snippet": {
       "publishedAt": "2026-12-05T20:53:00Z",
@@ -773,8 +1019,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/p3oYUOcYzWs/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -797,7 +1043,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "29",
+      "viewCount": "43",
       "likeCount": "0",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -805,7 +1051,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "t-o5LUozQUoMciMneDqYHWZqPzI",
+    "etag": "kV1Pws0so7RobWnsDX6vhLnKTMQ",
     "id": "R9MXRv8I0ts",
     "snippet": {
       "publishedAt": "2026-12-05T20:52:40Z",
@@ -840,8 +1086,8 @@
         },
         "shortsAspectRatio": {
           "url": "https://i.ytimg.com/vi/R9MXRv8I0ts/sardefault.jpg",
-          "width": 608,
-          "height": 1080
+          "width": 1080,
+          "height": 1920
         }
       },
       "channelTitle": "César Soto Valero",
@@ -864,15 +1110,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "401",
-      "likeCount": "4",
+      "viewCount": "492",
+      "likeCount": "5",
       "favoriteCount": "0",
       "commentCount": "1"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "_5SGBtkVH74Q4bBzNrCZgAVvLcU",
+    "etag": "_lWnFQ0bHle9oikr-N7wxC9RtV8",
     "id": "Y_JX0C5sAEo",
     "snippet": {
       "publishedAt": "2026-09-10T04:59:45Z",
@@ -926,7 +1172,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "448",
+      "viewCount": "452",
       "likeCount": "13",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -934,7 +1180,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "zOjRz6QLfyiFCxXRdJRVwd8YG0Q",
+    "etag": "ANRvIKxsylARS-1DAJ45etvSM0w",
     "id": "OdJjEIthtzg",
     "snippet": {
       "publishedAt": "2026-08-21T22:00:09Z",
@@ -993,7 +1239,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "763",
+      "viewCount": "766",
       "likeCount": "13",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -1001,7 +1247,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "5dzvzsbHM8eSknCcahDDZjMZlXM",
+    "etag": "qTGK8gBHX6csFZfzAx-F4omnebQ",
     "id": "BvGnN4aQfA8",
     "snippet": {
       "publishedAt": "2026-08-17T16:28:39Z",
@@ -1073,7 +1319,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "143",
+      "viewCount": "145",
       "likeCount": "7",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1163,7 +1409,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "D2Ezksm7Lp2dW6Mg8rClytWgjSc",
+    "etag": "-HlIMgaXCx9xeS6r1T8aZhc7qfg",
     "id": "mZLdO8_Q2m8",
     "snippet": {
       "publishedAt": "2026-08-01T12:00:19Z",
@@ -1235,7 +1481,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "162",
+      "viewCount": "163",
       "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1243,7 +1489,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "PkThsAIpb5TJu2plEMrmhGm4VdI",
+    "etag": "dYcjMVVUucE2Plb2dY2hGGQ0p9I",
     "id": "NVpm5I2KSRE",
     "snippet": {
       "publishedAt": "2026-07-25T16:13:47Z",
@@ -1314,7 +1560,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "601",
+      "viewCount": "603",
       "likeCount": "16",
       "favoriteCount": "0",
       "commentCount": "6"
@@ -1322,7 +1568,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "asDLfrDxtvZTe94ejOsxGyFf0OY",
+    "etag": "fx8hEDn59lywrkLGw56nmDhyHZw",
     "id": "-322bwe4oNQ",
     "snippet": {
       "publishedAt": "2026-07-19T12:16:28Z",
@@ -1395,7 +1641,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "257",
+      "viewCount": "260",
       "likeCount": "6",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1643,7 +1889,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "p0XB791u_6y_p0YAvMOnGXGLSok",
+    "etag": "jz7EPL_gUlxmzX2PigtmvO80YMw",
     "id": "oLu-KGJ_x0E",
     "snippet": {
       "publishedAt": "2026-06-20T08:30:46Z",
@@ -1712,7 +1958,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "499",
+      "viewCount": "506",
       "likeCount": "11",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -1720,7 +1966,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "guKMbCwGQgKNlo177REA1hNJEQM",
+    "etag": "WlnkQOb49nf0EZEoQKA1nza8uu4",
     "id": "Ikk2f0gEPuY",
     "snippet": {
       "publishedAt": "2026-06-06T19:11:28Z",
@@ -1789,7 +2035,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "204",
+      "viewCount": "208",
       "likeCount": "4",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -1797,7 +2043,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "DPKdHMyZNBrLz95tQLHeJDW86yU",
+    "etag": "cUs6cnpdoG37oadkzGCQx3E3Yhw",
     "id": "VO5gC3RakSk",
     "snippet": {
       "publishedAt": "2026-05-24T14:46:16Z",
@@ -1851,7 +2097,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "261",
+      "viewCount": "272",
       "likeCount": "2",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -2012,7 +2258,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "ZoqWOwW4O7m87mOPrXqOwV_oZNQ",
+    "etag": "9XPjaynsIaBuD2CZuGTlC-Cx5f4",
     "id": "rGspkFASp8k",
     "snippet": {
       "publishedAt": "2026-04-29T14:45:07Z",
@@ -2081,7 +2327,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "51",
+      "viewCount": "52",
       "likeCount": "4",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -2184,7 +2430,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "FMCx64rPibGX81HV4g_wAfmCd5k",
+    "etag": "OGk5yPiFCUe7QCB1z5H9lYB_vSQ",
     "id": "gxlFNuoFRPw",
     "snippet": {
       "publishedAt": "2026-04-21T12:45:57Z",
@@ -2255,7 +2501,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "999",
+      "viewCount": "1001",
       "likeCount": "18",
       "favoriteCount": "0",
       "commentCount": "9"
@@ -2427,7 +2673,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "qXfkbQu3Vw2K0jWJjF24dF58Ky4",
+    "etag": "PI2RN5A0IS4BkBU-hSmmtK0Ksyo",
     "id": "s-s_jlTwCVE",
     "snippet": {
       "publishedAt": "2026-02-28T17:31:59Z",
@@ -2496,7 +2742,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "533",
+      "viewCount": "538",
       "likeCount": "16",
       "favoriteCount": "0",
       "commentCount": "5"
@@ -2504,7 +2750,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "Jmeg2nc5Z837MX1ajPLmjEW8448",
+    "etag": "BungQIdKNkFQtoEFCd5TW2EXPF0",
     "id": "iXxARSrgCKI",
     "snippet": {
       "publishedAt": "2026-02-20T19:59:19Z",
@@ -2572,7 +2818,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1156",
+      "viewCount": "1168",
       "likeCount": "23",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -2580,7 +2826,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "0O5UMg0akwbUgilm0k7HVcAfgdI",
+    "etag": "w4ZeFlvTmNc1Qzm8KvbQIF6__9s",
     "id": "OaN0u1bN1Qk",
     "snippet": {
       "publishedAt": "2026-02-14T17:35:03Z",
@@ -2655,7 +2901,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "459",
+      "viewCount": "462",
       "likeCount": "19",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -2906,7 +3152,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "cWXdJ4XZM6iftlMlbAHr_J8g8ek",
+    "etag": "9nCD5OS9Wtu5_S4uor9nn8pOOCA",
     "id": "maIBlxGubeI",
     "snippet": {
       "publishedAt": "2026-01-17T13:17:46Z",
@@ -2986,7 +3232,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "7690",
+      "viewCount": "7696",
       "likeCount": "135",
       "favoriteCount": "0",
       "commentCount": "23"
@@ -3257,7 +3503,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "IL7IFrv1G_c9WzZocmCQBLPtcPU",
+    "etag": "PXegdmNnpBkYLQTXNuRlHr7vO0U",
     "id": "AM6Us--nDRo",
     "snippet": {
       "publishedAt": "2025-11-22T13:59:31Z",
@@ -3336,7 +3582,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1201",
+      "viewCount": "1203",
       "likeCount": "44",
       "favoriteCount": "0",
       "commentCount": "11"
@@ -3344,7 +3590,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "-16OxJnatDL1dGVQ2x9-wuJoOik",
+    "etag": "K8YbFiGWbcsSuyM3ngumtgaYJ_0",
     "id": "756pgcDQO5E",
     "snippet": {
       "publishedAt": "2025-10-26T13:46:09Z",
@@ -3425,7 +3671,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "271",
+      "viewCount": "272",
       "likeCount": "19",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -3522,7 +3768,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "AH6-7ZdqjZy_-kl_v6BXtmdfna8",
+    "etag": "XmvuC3RhN91M1SiGgePrZWEVklc",
     "id": "RgzeESzBa4Y",
     "snippet": {
       "publishedAt": "2025-09-22T05:09:32Z",
@@ -3597,15 +3843,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "4304",
-      "likeCount": "148",
+      "viewCount": "4385",
+      "likeCount": "150",
       "favoriteCount": "0",
       "commentCount": "32"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "GEFc1FXAC5lkT3a-7A8gARPGlKc",
+    "etag": "xeNi2KCPk9Bav8GjQnDPz0qPLHY",
     "id": "3s7xjI3g73w",
     "snippet": {
       "publishedAt": "2024-12-29T17:00:04Z",
@@ -3690,7 +3936,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "419",
+      "viewCount": "420",
       "likeCount": "12",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -3698,7 +3944,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "CqeO2CsQzMi0iNZafbCGnfrID24",
+    "etag": "W0Z-zVUdJTT9wcxtWqWPfU7bs9Q",
     "id": "c-JIlLList4",
     "snippet": {
       "publishedAt": "2024-12-22T21:00:18Z",
@@ -3773,7 +4019,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "342",
+      "viewCount": "345",
       "likeCount": "11",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -4113,7 +4359,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "pVldLHGew8-5VWN8zn490gsRm_U",
+    "etag": "g7Sp8M0fb044Hfl1vi9gtN3LLq0",
     "id": "y0mztKEUwzw",
     "snippet": {
       "publishedAt": "2024-10-14T05:00:43Z",
@@ -4185,7 +4431,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "503",
+      "viewCount": "504",
       "likeCount": "19",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -4337,7 +4583,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "lsz-ErB7pKvVkSPwlwUNF8Hc-RA",
+    "etag": "H2puPW5whcL1l4IqmYmF7Cu55cU",
     "id": "DqL3-bnSCy0",
     "snippet": {
       "publishedAt": "2024-09-14T15:00:10Z",
@@ -4399,7 +4645,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1258",
+      "viewCount": "1261",
       "likeCount": "65",
       "favoriteCount": "0",
       "commentCount": "37"
@@ -4407,7 +4653,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "lz4j96gkTragrwdmXQ883nLQmro",
+    "etag": "PsdFrWKcQ8Q_xMftwZKerOlFKbM",
     "id": "k31h3hoV-Us",
     "snippet": {
       "publishedAt": "2024-08-11T15:00:41Z",
@@ -4461,7 +4707,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "392",
+      "viewCount": "395",
       "likeCount": "9",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -4469,7 +4715,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "OD6sAF2GKUTKlpNuQwaWnRaTmRg",
+    "etag": "BddWA5JzKMbJw44un92ze_H7q_M",
     "id": "jdnWhkgA_rM",
     "snippet": {
       "publishedAt": "2024-08-04T15:00:50Z",
@@ -4523,15 +4769,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1466",
-      "likeCount": "43",
+      "viewCount": "1479",
+      "likeCount": "44",
       "favoriteCount": "0",
       "commentCount": "3"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "GYICT-oTkSCzFT64Mw_Mycdonl8",
+    "etag": "a2UAuUHpK77C-a2zQ4ocdV4-ljY",
     "id": "-3txwKTHe4Y",
     "snippet": {
       "publishedAt": "2024-07-28T15:00:00Z",
@@ -4592,7 +4838,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "465",
+      "viewCount": "466",
       "likeCount": "11",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -4600,7 +4846,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "c8K24JYibH5vvPiMo44_Tbkz74E",
+    "etag": "X69K8fw2Mt4RlHugcxe0LH6-kg4",
     "id": "TrYB4D_1flA",
     "snippet": {
       "publishedAt": "2024-07-21T16:00:32Z",
@@ -4659,15 +4905,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "245",
-      "likeCount": "16",
+      "viewCount": "248",
+      "likeCount": "17",
       "favoriteCount": "0",
       "commentCount": "4"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "AD1zoif4bLwj1dv5CCbl9mkvg5Y",
+    "etag": "kXb2nS3x1afxP3ubSYiT8XMC1f0",
     "id": "7IoXciSucw4",
     "snippet": {
       "publishedAt": "2023-10-14T22:00:04Z",
@@ -4720,7 +4966,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "226",
+      "viewCount": "228",
       "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -5129,7 +5375,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "1HeeZnAhpUIqHxmIwQriXSDslrw",
+    "etag": "f2BbM3AkscMLAaVNzRRxunujA98",
     "id": "8SndbPMwdWE",
     "snippet": {
       "publishedAt": "2021-08-31T05:55:17Z",
@@ -5189,7 +5435,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "305",
+      "viewCount": "306",
       "likeCount": "12",
       "favoriteCount": "0",
       "commentCount": "11"
