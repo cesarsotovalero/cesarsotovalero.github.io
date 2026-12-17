@@ -15,7 +15,8 @@ I wrote it to offer clarity, not just for recruiters and hiring managers, but al
 # TL;DR
 
 I’m looking to contribute to impactful and meaningful projects, ideally within a large, established organization (not startups).
-My interest lies in research and engineering roles that emphasize innovation, scalability, and real-world impact.
+At the moment, I'm only interested in **AI Lead positions**, i.e., leading roles beyond senior level, where I can set technical direction and guide a team.
+My interest lies in research and engineering leadership that emphasizes innovation, scalability, and real-world impact.
 
 The ideal environment is collaborative, diverse, and inclusive, where I can grow, mentor others, and help solve complex challenges.
 While I prefer hybrid work, I’m open to on-site arrangements if they align with my goals and values.
@@ -88,7 +89,7 @@ These meetings are less about micromanagement and more about connection, clarity
 
 # Closing Thoughts
 
-In short, I’m only interested in roles that align with my technical strengths, ethical values, and desire for continuous growth.
+In short, I’m only interested in AI Lead roles (beyond-senior leadership) that align with my technical strengths, ethical values, and desire for continuous growth.
 I believe that doing meaningful work.
 Serving to something bigger than ourselves is one of the core ingredients of a fulfilling life.
 
