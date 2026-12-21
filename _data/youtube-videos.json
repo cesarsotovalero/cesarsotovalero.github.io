@@ -1,7 +1,246 @@
 [
   {
     "kind": "youtube#video",
-    "etag": "1OJeqw7BBDWVsOgzl-WxfJOcom8",
+    "etag": "4DjLSRrPlk-PUc_htXqIBIkcE7w",
+    "id": "ttgteGPebgw",
+    "snippet": {
+      "publishedAt": "2026-12-20T13:00:02Z",
+      "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
+      "title": "AI, Formal Verification, and The Bug-Free Lie",
+      "description": "How can a protocol have a mathematical proof and still leave room for critical bugs in real systems? Watch what happens when two Raft replicas disagree, then follow a new server as it restores an old snapshot.\n\nWe’ll look at the effort behind seL4, the work AI can do for a proof checker, and the question that still falls to the engineer. Which behaviors did the specification leave out?\n\n0:00 Introduction\n1:33 The Human Bottleneck\n4:03 The Specification Bottleneck\n7:09 What a Proof Guarantees\n\nSubscribe for more videos about the human side of software engineering.\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\nSources in the video\n• [1] Prediction: AI will make formal verification go mainstream, martin.kleppmann.com https://martin.kleppmann.com/2025/12/08/ai-formal-verification.html\n• [2] Zelkova - 100 Million+ SMT Queries a Day, sos-vo.org https://sos-vo.org/node/94472\n• Zelkova query volume https://www.amazon.science/publications/a-billion-smt-queries-a-day\n• [3] wikipedia.org, en.wikipedia.org https://en.wikipedia.org/wiki/Raft_(algorithm)\n• [4] Lim, Antithesis https://antithesis.com/blog/2026/finding-bugs-in-raft-implementations/\n• [5] 9 theses on AI, smunshi.net https://smunshi.net/posts/ai-theses.html\n• [6] Newcombe et al. (2015), Amazon Science https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods\n\nFootage credits\n• Video by Mikhail Nilov on Pexels\n• Video by olenchic on Pixabay\n• Video by khanhhoangminh 3 on Pexels\n\n#FormalVerification #SoftwareEngineering #Raft",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ttgteGPebgw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ttgteGPebgw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ttgteGPebgw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ttgteGPebgw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ttgteGPebgw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/ttgteGPebgw/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      },
+      "channelTitle": "César Soto Valero",
+      "tags": [
+        "AI code generation",
+        "AI safety",
+        "Antithesis testing",
+        "Raft consensus protocol",
+        "TLA+",
+        "distributed systems",
+        "formal verification",
+        "proof engineering",
+        "seL4",
+        "software bugs",
+        "software reliability",
+        "software specification"
+      ],
+      "categoryId": "28",
+      "liveBroadcastContent": "none",
+      "defaultLanguage": "en",
+      "localized": {
+        "title": "AI, Formal Verification, and The Bug-Free Lie",
+        "description": "How can a protocol have a mathematical proof and still leave room for critical bugs in real systems? Watch what happens when two Raft replicas disagree, then follow a new server as it restores an old snapshot.\n\nWe’ll look at the effort behind seL4, the work AI can do for a proof checker, and the question that still falls to the engineer. Which behaviors did the specification leave out?\n\n0:00 Introduction\n1:33 The Human Bottleneck\n4:03 The Specification Bottleneck\n7:09 What a Proof Guarantees\n\nSubscribe for more videos about the human side of software engineering.\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\nSources in the video\n• [1] Prediction: AI will make formal verification go mainstream, martin.kleppmann.com https://martin.kleppmann.com/2025/12/08/ai-formal-verification.html\n• [2] Zelkova - 100 Million+ SMT Queries a Day, sos-vo.org https://sos-vo.org/node/94472\n• Zelkova query volume https://www.amazon.science/publications/a-billion-smt-queries-a-day\n• [3] wikipedia.org, en.wikipedia.org https://en.wikipedia.org/wiki/Raft_(algorithm)\n• [4] Lim, Antithesis https://antithesis.com/blog/2026/finding-bugs-in-raft-implementations/\n• [5] 9 theses on AI, smunshi.net https://smunshi.net/posts/ai-theses.html\n• [6] Newcombe et al. (2015), Amazon Science https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods\n\nFootage credits\n• Video by Mikhail Nilov on Pexels\n• Video by olenchic on Pixabay\n• Video by khanhhoangminh 3 on Pexels\n\n#FormalVerification #SoftwareEngineering #Raft"
+      },
+      "defaultAudioLanguage": "en"
+    },
+    "contentDetails": {
+      "duration": "PT9M15S",
+      "dimension": "2d",
+      "definition": "hd",
+      "caption": "true",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "statistics": {
+      "viewCount": "21",
+      "likeCount": "4",
+      "favoriteCount": "0",
+      "commentCount": "0"
+    }
+  },
+  {
+    "kind": "youtube#video",
+    "etag": "6TY8TcS6VTgNBaZps7sN4Dx2-WI",
+    "id": "FBHSdg4xrG0",
+    "snippet": {
+      "publishedAt": "2026-12-19T08:00:31Z",
+      "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
+      "title": "AI is Running Out of Data... What's Next?",
+      "description": "What happens when AI labs run short of public text to train on? Imagine an AI agent trying to buy one pair of black socks. What should happen if it puts ten pairs in the cart, or picks the wrong color? I use that example to explain reinforcement learning from verifiable rewards (RLVR), how AI agents practice in simulated environments, and why lawyers, radiologists and engineers have a role in designing those environments.\n\nSubscribe for more videos about AI and software engineering\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\nChapters\n0:00 Introduction\n1:15 The Data Wall\n3:00 From Knowing to Doing\n5:36 The Environment Economy\n7:57 The Age of the Expert\n9:58 From Libraries to Workshops\n\nFurther reading\n• Will we run out of data? https://arxiv.org/abs/2211.04325\n• Prime Intellect’s Series A announcement https://www.primeintellect.ai/blog/series-a\n• Reporting on training environments https://techcrunch.com/2025/09/21/silicon-valley-bets-big-on-environments-to-train-ai-agents/\n\nSources:\n[1] Scaling laws for neural language models, OpenAI https://openai.com/index/scaling-laws-for-neural-language-models/\n[2] vibeleaderboard.ai https://www.vibeleaderboard.ai/intel/ed295090-d819-4833-a085-96a93b58c8af\n[3] 2025 LLM Year in Review (2025), Karpathy https://karpathy.bearblog.dev/year-in-review-2025/\n[4] medium.com https://medium.com/artificial-synapse-media/inside-the-billion-dollar-boom-of-ai-training-simulations-how-reinforcement-learning-environments-4d5834e63fe8\n[5] Kumar (2025), Cyprus Business Group (CBG) https://cbg.com.cy/silicon-valley-invests-heavily-in-virtual-environments-to-train-ai-agents/\n[6] Vorobyov & Hrybovskyi (2026), EltexSoft https://eltexsoft.com/blog/rl-environment-pricing-2026-what-labs-pay/\n[7] Ostermann (2026), DEV Community https://dev.to/lukeo/the-rl-environment-platform-landscape-in-2026-3j5g\n[8] wikipedia.org, en.wikipedia.org https://en.wikipedia.org/wiki/Prime_Intellect\n[9] Schulze (2026), Startup Fortune https://startupfortune.com/prime-intellect-raises-130-million-to-let-companies-own-their-ai-models/\n\nB-roll:\n• Video by Dominik Zítka on Pexels\n• Video by SHVETS production on Pexels\n• Video by we-o_rd35pxa9_zqvu1rca on Pixabay\n\n#AI #MachineLearning #ReinforcementLearning",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/FBHSdg4xrG0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/FBHSdg4xrG0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/FBHSdg4xrG0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/FBHSdg4xrG0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/FBHSdg4xrG0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "César Soto Valero",
+      "tags": [
+        "AI",
+        "AI Environments",
+        "AI Training Data",
+        "Andrej Karpathy",
+        "Artificial Intelligence",
+        "Data Wall",
+        "Future of AI",
+        "LLM",
+        "Large Language Models",
+        "Machine Learning",
+        "Prime Intellect",
+        "Reinforcement Learning",
+        "Synthetic Data"
+      ],
+      "categoryId": "28",
+      "liveBroadcastContent": "none",
+      "defaultLanguage": "en",
+      "localized": {
+        "title": "AI is Running Out of Data... What's Next?",
+        "description": "What happens when AI labs run short of public text to train on? Imagine an AI agent trying to buy one pair of black socks. What should happen if it puts ten pairs in the cart, or picks the wrong color? I use that example to explain reinforcement learning from verifiable rewards (RLVR), how AI agents practice in simulated environments, and why lawyers, radiologists and engineers have a role in designing those environments.\n\nSubscribe for more videos about AI and software engineering\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\nChapters\n0:00 Introduction\n1:15 The Data Wall\n3:00 From Knowing to Doing\n5:36 The Environment Economy\n7:57 The Age of the Expert\n9:58 From Libraries to Workshops\n\nFurther reading\n• Will we run out of data? https://arxiv.org/abs/2211.04325\n• Prime Intellect’s Series A announcement https://www.primeintellect.ai/blog/series-a\n• Reporting on training environments https://techcrunch.com/2025/09/21/silicon-valley-bets-big-on-environments-to-train-ai-agents/\n\nSources:\n[1] Scaling laws for neural language models, OpenAI https://openai.com/index/scaling-laws-for-neural-language-models/\n[2] vibeleaderboard.ai https://www.vibeleaderboard.ai/intel/ed295090-d819-4833-a085-96a93b58c8af\n[3] 2025 LLM Year in Review (2025), Karpathy https://karpathy.bearblog.dev/year-in-review-2025/\n[4] medium.com https://medium.com/artificial-synapse-media/inside-the-billion-dollar-boom-of-ai-training-simulations-how-reinforcement-learning-environments-4d5834e63fe8\n[5] Kumar (2025), Cyprus Business Group (CBG) https://cbg.com.cy/silicon-valley-invests-heavily-in-virtual-environments-to-train-ai-agents/\n[6] Vorobyov & Hrybovskyi (2026), EltexSoft https://eltexsoft.com/blog/rl-environment-pricing-2026-what-labs-pay/\n[7] Ostermann (2026), DEV Community https://dev.to/lukeo/the-rl-environment-platform-landscape-in-2026-3j5g\n[8] wikipedia.org, en.wikipedia.org https://en.wikipedia.org/wiki/Prime_Intellect\n[9] Schulze (2026), Startup Fortune https://startupfortune.com/prime-intellect-raises-130-million-to-let-companies-own-their-ai-models/\n\nB-roll:\n• Video by Dominik Zítka on Pexels\n• Video by SHVETS production on Pexels\n• Video by we-o_rd35pxa9_zqvu1rca on Pixabay\n\n#AI #MachineLearning #ReinforcementLearning"
+      },
+      "defaultAudioLanguage": "en"
+    },
+    "contentDetails": {
+      "duration": "PT10M49S",
+      "dimension": "2d",
+      "definition": "hd",
+      "caption": "true",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "statistics": {
+      "viewCount": "38",
+      "likeCount": "3",
+      "favoriteCount": "0",
+      "commentCount": "0"
+    }
+  },
+  {
+    "kind": "youtube#video",
+    "etag": "GWv98h8j2QRM6saa7hIWGORb3Hk",
+    "id": "318oGUat3Lc",
+    "snippet": {
+      "publishedAt": "2026-12-16T11:00:07Z",
+      "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
+      "title": "The Productivity Trap Costing Your Engineering Career",
+      "description": "You feel productive by constantly consuming articles, tutorials, and talks, but this cycle of digital over-consumption is quietly sabotaging your career. This isn't just about feeling overwhelmed; it's fundamentally rewiring your brain and degrading the core skills that define a great engineer.\n\nThis video covers:\n→ Why consuming information *about* engineering is not the same as doing the work.\n→ How constant context-switching and shallow consumption destroy your ability to perform deep work.\n→ The danger of outsourcing your core problem-solving ability to search engines and AI.\n→ A simple, 7-day challenge to reclaim your focus and build the muscle of thinking first.\n\nThis video is for software engineers who feel stuck in a cycle of learning and consumption but see little actual improvement in their core problem-solving abilities and career progression.\n\n✨ 𝗦𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 for practical insights on AI and software engineering that go beyond the hype:\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n#ProductivityTrap #SoftwareEngineering #DeepWork #EngineeringCareer #DeveloperProductivity #Focus #CareerAdvice #ProblemSolving\n\nChapters:\n0:00 INTRODUCTION\n1:26 THE ILLUSION OF PROGRESS\n3:48 THE EROSION OF DEEP WORK\n6:23 THE OUTSOURCING OF YOUR BRAIN\n9:08 THE PATH BACK TO REAL WORK\n10:59 CLOSING\n\nSources:\n• De et al. (2025), Cureus https://pmc.ncbi.nlm.nih.gov/articles/PMC11804976/\n• Social Media and the Brain: Dopamine, Distraction, and… (2026), Neurosity https://neurosity.co/guides/social-media-brain-dopamine-attention\n• Digital Media Effects on Dopamine and Attention Spans (2026), Mental Momentum Research https://research.mental-momentum.ai/r/digital-media-effects-dopamine-attention-ywqqj9\n• Lizzi (2026), Perimeter Behavioral Health https://perimeter-behavioral.com/adhd-or-digital-overload-how-screen-time-is-affecting-focus-anxiety-and-mental-health/\n• nationaltraining.edu.au https://nationaltraining.edu.au/digital-distractions-deep-thinking/\n• Natejrae (2026), Braintastic! Science https://www.braintasticscience.com/post/the-neuroscience-of-boredom-why-doing-nothing-is-good-for-brain-development\n• Medium.com https://medium.com/pen-with-paper/digital-overstimulation-rebuilding-your-attention-span-23e3c6d39148\n• The Science of Boredom (2020), SQ Online https://sqonline.ucsd.edu/2020/11/the-science-of-boredom/\n\nB-roll:\n• Roman Odintsov on Pexels\n• TREEDEO.ST on Pexels\n• SHOX ART on Pexels",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/318oGUat3Lc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/318oGUat3Lc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/318oGUat3Lc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/318oGUat3Lc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/318oGUat3Lc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/318oGUat3Lc/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      },
+      "channelTitle": "César Soto Valero",
+      "tags": [
+        "career advice",
+        "career growth",
+        "deep work",
+        "developer productivity",
+        "distraction",
+        "engineering career",
+        "focus",
+        "how to learn",
+        "problem solving",
+        "productivity trap",
+        "senior engineer",
+        "software engineer"
+      ],
+      "categoryId": "28",
+      "liveBroadcastContent": "none",
+      "defaultLanguage": "en",
+      "localized": {
+        "title": "The Productivity Trap Costing Your Engineering Career",
+        "description": "You feel productive by constantly consuming articles, tutorials, and talks, but this cycle of digital over-consumption is quietly sabotaging your career. This isn't just about feeling overwhelmed; it's fundamentally rewiring your brain and degrading the core skills that define a great engineer.\n\nThis video covers:\n→ Why consuming information *about* engineering is not the same as doing the work.\n→ How constant context-switching and shallow consumption destroy your ability to perform deep work.\n→ The danger of outsourcing your core problem-solving ability to search engines and AI.\n→ A simple, 7-day challenge to reclaim your focus and build the muscle of thinking first.\n\nThis video is for software engineers who feel stuck in a cycle of learning and consumption but see little actual improvement in their core problem-solving abilities and career progression.\n\n✨ 𝗦𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 for practical insights on AI and software engineering that go beyond the hype:\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n#ProductivityTrap #SoftwareEngineering #DeepWork #EngineeringCareer #DeveloperProductivity #Focus #CareerAdvice #ProblemSolving\n\nChapters:\n0:00 INTRODUCTION\n1:26 THE ILLUSION OF PROGRESS\n3:48 THE EROSION OF DEEP WORK\n6:23 THE OUTSOURCING OF YOUR BRAIN\n9:08 THE PATH BACK TO REAL WORK\n10:59 CLOSING\n\nSources:\n• De et al. (2025), Cureus https://pmc.ncbi.nlm.nih.gov/articles/PMC11804976/\n• Social Media and the Brain: Dopamine, Distraction, and… (2026), Neurosity https://neurosity.co/guides/social-media-brain-dopamine-attention\n• Digital Media Effects on Dopamine and Attention Spans (2026), Mental Momentum Research https://research.mental-momentum.ai/r/digital-media-effects-dopamine-attention-ywqqj9\n• Lizzi (2026), Perimeter Behavioral Health https://perimeter-behavioral.com/adhd-or-digital-overload-how-screen-time-is-affecting-focus-anxiety-and-mental-health/\n• nationaltraining.edu.au https://nationaltraining.edu.au/digital-distractions-deep-thinking/\n• Natejrae (2026), Braintastic! Science https://www.braintasticscience.com/post/the-neuroscience-of-boredom-why-doing-nothing-is-good-for-brain-development\n• Medium.com https://medium.com/pen-with-paper/digital-overstimulation-rebuilding-your-attention-span-23e3c6d39148\n• The Science of Boredom (2020), SQ Online https://sqonline.ucsd.edu/2020/11/the-science-of-boredom/\n\nB-roll:\n• Roman Odintsov on Pexels\n• TREEDEO.ST on Pexels\n• SHOX ART on Pexels"
+      },
+      "defaultAudioLanguage": "en"
+    },
+    "contentDetails": {
+      "duration": "PT11M51S",
+      "dimension": "2d",
+      "definition": "hd",
+      "caption": "true",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "statistics": {
+      "viewCount": "75",
+      "likeCount": "3",
+      "favoriteCount": "0",
+      "commentCount": "0"
+    }
+  },
+  {
+    "kind": "youtube#video",
+    "etag": "CTGvyG9ZUt3MBfELstqnPM5By4Y",
     "id": "jM9t0Tku-OA",
     "snippet": {
       "publishedAt": "2026-12-13T10:51:38Z",
@@ -75,15 +314,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "42",
-      "likeCount": "1",
+      "viewCount": "130",
+      "likeCount": "4",
       "favoriteCount": "0",
       "commentCount": "1"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "S6ekn4FjoxSK7oZkCu-iSDqqico",
+    "etag": "yBjIfjEAqGkGmqVpexY3gpAiClc",
     "id": "DyhxEchY0JQ",
     "snippet": {
       "publishedAt": "2026-12-12T09:48:39Z",
@@ -156,15 +395,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "223",
-      "likeCount": "3",
+      "viewCount": "364",
+      "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "0"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "1x8zCpJ1J0VLXZQimDRPlEM4DeA",
+    "etag": "RuBiaNniIw_0q77dyD1QZAZD5W8",
     "id": "70ewfCTVFmY",
     "snippet": {
       "publishedAt": "2026-12-07T13:10:03Z",
@@ -239,7 +478,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "230",
+      "viewCount": "243",
       "likeCount": "4",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -247,7 +486,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "slQYSch_nGmtdT_Mpb_K-0F8EAU",
+    "etag": "PJGONSREP-NdHaKLfabXdpd2geg",
     "id": "CETi7pkEiDk",
     "snippet": {
       "publishedAt": "2026-12-06T09:21:20Z",
@@ -306,15 +545,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "573",
-      "likeCount": "8",
+      "viewCount": "929",
+      "likeCount": "15",
       "favoriteCount": "0",
       "commentCount": "1"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "1ku7OlmEh_PXbUWQYvtjBAJS7Lw",
+    "etag": "L4pkkN0naBsHk0dMCd3aYUK9VgM",
     "id": "hVw8Od02adM",
     "snippet": {
       "publishedAt": "2026-12-06T08:56:29Z",
@@ -373,7 +612,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "250",
+      "viewCount": "255",
       "likeCount": "9",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -381,7 +620,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "QoFR1dvRy7iS39J0m9NYwCZRwLo",
+    "etag": "zxqESjBCb3HfVceBBJEwn0Xra6Q",
     "id": "GOGs4z0X0AA",
     "snippet": {
       "publishedAt": "2026-12-06T08:43:06Z",
@@ -440,7 +679,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "87",
+      "viewCount": "88",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -448,7 +687,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "KdrjRnjCFk0winucWKFdV4_0sWY",
+    "etag": "9IMeVzVNEnfxwUt-LLYZ_qHffvE",
     "id": "N-pwTBPjAvs",
     "snippet": {
       "publishedAt": "2026-12-05T21:05:11Z",
@@ -507,7 +746,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "54",
+      "viewCount": "55",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -515,7 +754,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "Yl34Vs8wt8JpsWS2Juk8KeFDG9Y",
+    "etag": "Zbl7rth0NfOzcKvYBqJQJ8anWns",
     "id": "MSlRpcKbYfA",
     "snippet": {
       "publishedAt": "2026-12-05T21:02:47Z",
@@ -574,7 +813,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "37",
+      "viewCount": "40",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -582,7 +821,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "kxlzxy16o4sYxGZvaxIcZqdslkM",
+    "etag": "ZMstg8MVqCkBANfLik_rgg-KowU",
     "id": "i0ZzlXjDRw8",
     "snippet": {
       "publishedAt": "2026-12-05T20:59:57Z",
@@ -641,7 +880,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "219",
+      "viewCount": "227",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -716,7 +955,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "p8prDIjG3ZVLbUyjejN4mrQEBvc",
+    "etag": "8NgRQ2uY0TJogjFHfRKSJ1e5sVY",
     "id": "96vLXflJjlY",
     "snippet": {
       "publishedAt": "2026-12-05T20:56:29Z",
@@ -775,7 +1014,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "63",
+      "viewCount": "68",
       "likeCount": "2",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -917,7 +1156,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "EZsp5sQW0bJeMNvYS2ITKe8SXEU",
+    "etag": "SN7sINM37NQFmUyPZefLv0CbaOI",
     "id": "1ncyy4wiGwI",
     "snippet": {
       "publishedAt": "2026-12-05T20:52:05Z",
@@ -976,7 +1215,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "37",
+      "viewCount": "40",
       "likeCount": "0",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -984,7 +1223,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "VittRhbjA7IJ9wlQ3uXxLQVT-ng",
+    "etag": "eS93JM2J4eWkpq0mL6phurbU36Q",
     "id": "p3oYUOcYzWs",
     "snippet": {
       "publishedAt": "2026-12-05T20:53:00Z",
@@ -1043,7 +1282,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "43",
+      "viewCount": "45",
       "likeCount": "0",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -1051,7 +1290,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "kV1Pws0so7RobWnsDX6vhLnKTMQ",
+    "etag": "_iSH-z-4tudUVob2gaPAX_aSA2s",
     "id": "R9MXRv8I0ts",
     "snippet": {
       "publishedAt": "2026-12-05T20:52:40Z",
@@ -1110,7 +1349,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "492",
+      "viewCount": "499",
       "likeCount": "5",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1118,7 +1357,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "_lWnFQ0bHle9oikr-N7wxC9RtV8",
+    "etag": "OH1uT2gywBLd261ciurKDiWVJhk",
     "id": "Y_JX0C5sAEo",
     "snippet": {
       "publishedAt": "2026-09-10T04:59:45Z",
@@ -1172,7 +1411,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "452",
+      "viewCount": "454",
       "likeCount": "13",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -1180,7 +1419,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "ANRvIKxsylARS-1DAJ45etvSM0w",
+    "etag": "-3mbKHJE0a_Wom4q0_IlX1PlkFU",
     "id": "OdJjEIthtzg",
     "snippet": {
       "publishedAt": "2026-08-21T22:00:09Z",
@@ -1239,7 +1478,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "766",
+      "viewCount": "771",
       "likeCount": "13",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -1247,7 +1486,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "qTGK8gBHX6csFZfzAx-F4omnebQ",
+    "etag": "tupHvdv5maod7U9tHrKF2qRO1oc",
     "id": "BvGnN4aQfA8",
     "snippet": {
       "publishedAt": "2026-08-17T16:28:39Z",
@@ -1319,7 +1558,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "145",
+      "viewCount": "148",
       "likeCount": "7",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1327,7 +1566,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "eQADniiX1-VQBHuh34Qih7nLK5k",
+    "etag": "rHO7BDHAhSPLCYnBCFVBAaIMlYI",
     "id": "HTD9rLL3OAo",
     "snippet": {
       "publishedAt": "2026-08-11T20:45:13Z",
@@ -1401,7 +1640,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "189",
+      "viewCount": "191",
       "likeCount": "7",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -1409,7 +1648,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "-HlIMgaXCx9xeS6r1T8aZhc7qfg",
+    "etag": "iKkfesSfTUdRTwaEU4QBAb419oo",
     "id": "mZLdO8_Q2m8",
     "snippet": {
       "publishedAt": "2026-08-01T12:00:19Z",
@@ -1481,7 +1720,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "163",
+      "viewCount": "164",
       "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1489,7 +1728,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "dYcjMVVUucE2Plb2dY2hGGQ0p9I",
+    "etag": "kxEofZ3YolC12lC0aE7x8djcOwI",
     "id": "NVpm5I2KSRE",
     "snippet": {
       "publishedAt": "2026-07-25T16:13:47Z",
@@ -1560,7 +1799,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "603",
+      "viewCount": "611",
       "likeCount": "16",
       "favoriteCount": "0",
       "commentCount": "6"
@@ -1568,7 +1807,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "fx8hEDn59lywrkLGw56nmDhyHZw",
+    "etag": "4yEuBCW6DSodDGKayipAjGZvFPo",
     "id": "-322bwe4oNQ",
     "snippet": {
       "publishedAt": "2026-07-19T12:16:28Z",
@@ -1641,7 +1880,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "260",
+      "viewCount": "261",
       "likeCount": "6",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1649,7 +1888,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "wPafrpVHt6rGXB0lpTXguighZXk",
+    "etag": "9lVmdxZfXvdF-0elKVtQZ6qoRrs",
     "id": "oXu4iAhuM04",
     "snippet": {
       "publishedAt": "2026-07-09T17:30:19Z",
@@ -1722,7 +1961,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "166",
+      "viewCount": "167",
       "likeCount": "6",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1730,7 +1969,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "d9rj3DeoxRjKteIG6vVJ30Vx1jQ",
+    "etag": "6XG-vCL9hR9oEr0wz2nWPTZfEGg",
     "id": "t9pFgvFLxV0",
     "snippet": {
       "publishedAt": "2026-07-03T15:00:39Z",
@@ -1803,7 +2042,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "124",
+      "viewCount": "128",
       "likeCount": "3",
       "favoriteCount": "0",
       "commentCount": "5"
@@ -1889,7 +2128,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "jz7EPL_gUlxmzX2PigtmvO80YMw",
+    "etag": "OJJyJfQVOEBYRTQSOJG9XWsp_jI",
     "id": "oLu-KGJ_x0E",
     "snippet": {
       "publishedAt": "2026-06-20T08:30:46Z",
@@ -1958,7 +2197,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "506",
+      "viewCount": "511",
       "likeCount": "11",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -1966,7 +2205,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "WlnkQOb49nf0EZEoQKA1nza8uu4",
+    "etag": "55I606xRZ2DrNg8gCoG1z-PyjbI",
     "id": "Ikk2f0gEPuY",
     "snippet": {
       "publishedAt": "2026-06-06T19:11:28Z",
@@ -2035,7 +2274,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "208",
+      "viewCount": "210",
       "likeCount": "4",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -2043,7 +2282,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "cUs6cnpdoG37oadkzGCQx3E3Yhw",
+    "etag": "QhKQ5z9KC4hWfpardeLelrSdzLk",
     "id": "VO5gC3RakSk",
     "snippet": {
       "publishedAt": "2026-05-24T14:46:16Z",
@@ -2097,8 +2336,8 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "272",
-      "likeCount": "2",
+      "viewCount": "278",
+      "likeCount": "3",
       "favoriteCount": "0",
       "commentCount": "1"
     }
@@ -2258,7 +2497,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "9XPjaynsIaBuD2CZuGTlC-Cx5f4",
+    "etag": "UZHQmlfy1d1I55git6-xiRZbo2Y",
     "id": "rGspkFASp8k",
     "snippet": {
       "publishedAt": "2026-04-29T14:45:07Z",
@@ -2327,7 +2566,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "52",
+      "viewCount": "53",
       "likeCount": "4",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -2335,7 +2574,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "mgJsQPnQOJa3tIjQM3sQ5OsPW3w",
+    "etag": "LLdGjESHJ8W32fGUrNIsN76iZkI",
     "id": "AfaOvAXFCmg",
     "snippet": {
       "publishedAt": "2026-04-25T20:00:40Z",
@@ -2422,7 +2661,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "139",
+      "viewCount": "140",
       "likeCount": "3",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -2430,7 +2669,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "OGk5yPiFCUe7QCB1z5H9lYB_vSQ",
+    "etag": "n_KnpuN8GzIQinKv_f7ZPM7ICJg",
     "id": "gxlFNuoFRPw",
     "snippet": {
       "publishedAt": "2026-04-21T12:45:57Z",
@@ -2501,7 +2740,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1001",
+      "viewCount": "1004",
       "likeCount": "18",
       "favoriteCount": "0",
       "commentCount": "9"
@@ -2509,7 +2748,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "GBE5c1n7McIW4-GAmAozchRhefc",
+    "etag": "oEiQIKvaLeqqd0OoSnHk_Ae5CYg",
     "id": "Avngm8d2X6I",
     "snippet": {
       "publishedAt": "2026-04-14T22:00:00Z",
@@ -2579,7 +2818,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "72",
+      "viewCount": "74",
       "likeCount": "3",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -2673,7 +2912,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "PI2RN5A0IS4BkBU-hSmmtK0Ksyo",
+    "etag": "aLc4KqvA72x6qLWCSjGuj-ySQDc",
     "id": "s-s_jlTwCVE",
     "snippet": {
       "publishedAt": "2026-02-28T17:31:59Z",
@@ -2742,15 +2981,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "538",
-      "likeCount": "16",
+      "viewCount": "544",
+      "likeCount": "17",
       "favoriteCount": "0",
       "commentCount": "5"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "BungQIdKNkFQtoEFCd5TW2EXPF0",
+    "etag": "Jg8A8Mnu8Kjbmoj86QT1LAsKMzY",
     "id": "iXxARSrgCKI",
     "snippet": {
       "publishedAt": "2026-02-20T19:59:19Z",
@@ -2818,7 +3057,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1168",
+      "viewCount": "1174",
       "likeCount": "23",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -3062,7 +3301,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "WzJuFsFcP5WvyXJFFabFFLwWa3s",
+    "etag": "s-pScy7A5cn-mN5hdQff9orgZNQ",
     "id": "cCh5GKsipAM",
     "snippet": {
       "publishedAt": "2026-01-24T13:42:15Z",
@@ -3144,7 +3383,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "281",
+      "viewCount": "282",
       "likeCount": "10",
       "favoriteCount": "0",
       "commentCount": "11"
@@ -3152,7 +3391,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "9nCD5OS9Wtu5_S4uor9nn8pOOCA",
+    "etag": "Lw9rn9lG-NcTjWUI3hsvx2QbIDE",
     "id": "maIBlxGubeI",
     "snippet": {
       "publishedAt": "2026-01-17T13:17:46Z",
@@ -3232,7 +3471,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "7696",
+      "viewCount": "7700",
       "likeCount": "135",
       "favoriteCount": "0",
       "commentCount": "23"
@@ -3240,7 +3479,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "mpqxqa6Kt1JFhvtXgCFjyhpYbHo",
+    "etag": "tfqsJxpmbbptUJA7aNJmmRkGoeE",
     "id": "U06hExVnVbw",
     "snippet": {
       "publishedAt": "2026-01-11T08:25:06Z",
@@ -3319,7 +3558,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "241",
+      "viewCount": "242",
       "likeCount": "11",
       "favoriteCount": "0",
       "commentCount": "5"
@@ -3503,7 +3742,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "PXegdmNnpBkYLQTXNuRlHr7vO0U",
+    "etag": "_bewpkJFQp2O9D3Zv7vxwa4Vqhk",
     "id": "AM6Us--nDRo",
     "snippet": {
       "publishedAt": "2025-11-22T13:59:31Z",
@@ -3582,7 +3821,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1203",
+      "viewCount": "1206",
       "likeCount": "44",
       "favoriteCount": "0",
       "commentCount": "11"
@@ -3768,7 +4007,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "XmvuC3RhN91M1SiGgePrZWEVklc",
+    "etag": "x3xWdCIcUsGQRF2bN3FGGdcOzNE",
     "id": "RgzeESzBa4Y",
     "snippet": {
       "publishedAt": "2025-09-22T05:09:32Z",
@@ -3843,10 +4082,10 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "4385",
-      "likeCount": "150",
+      "viewCount": "4461",
+      "likeCount": "154",
       "favoriteCount": "0",
-      "commentCount": "32"
+      "commentCount": "33"
     }
   },
   {
@@ -4359,7 +4598,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "g7Sp8M0fb044Hfl1vi9gtN3LLq0",
+    "etag": "D5FeNwVeGI7O464x-8jLegE83xA",
     "id": "y0mztKEUwzw",
     "snippet": {
       "publishedAt": "2024-10-14T05:00:43Z",
@@ -4431,7 +4670,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "504",
+      "viewCount": "505",
       "likeCount": "19",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -4514,7 +4753,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "Pd_MLBeQL5E87og1Tc0CRnwk5yg",
+    "etag": "Y0ZO_K1rOlURmQQncMQsTHRdm-w",
     "id": "N7pY8VAt6g4",
     "snippet": {
       "publishedAt": "2024-09-22T14:00:29Z",
@@ -4576,14 +4815,14 @@
     },
     "statistics": {
       "viewCount": "12965",
-      "likeCount": "641",
+      "likeCount": "640",
       "favoriteCount": "0",
       "commentCount": "304"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "H2puPW5whcL1l4IqmYmF7Cu55cU",
+    "etag": "QGAcA3ei_ND1qc4UohKxf-E8Ti4",
     "id": "DqL3-bnSCy0",
     "snippet": {
       "publishedAt": "2024-09-14T15:00:10Z",
@@ -4645,7 +4884,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1261",
+      "viewCount": "1263",
       "likeCount": "65",
       "favoriteCount": "0",
       "commentCount": "37"
@@ -4653,7 +4892,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "PsdFrWKcQ8Q_xMftwZKerOlFKbM",
+    "etag": "hnvRF2hVVw5DVpzrC6CeZu8NSvA",
     "id": "k31h3hoV-Us",
     "snippet": {
       "publishedAt": "2024-08-11T15:00:41Z",
@@ -4707,7 +4946,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "395",
+      "viewCount": "401",
       "likeCount": "9",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -4715,7 +4954,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "BddWA5JzKMbJw44un92ze_H7q_M",
+    "etag": "hxvHlgahnEfHmE3n-8JCWtOh9Tk",
     "id": "jdnWhkgA_rM",
     "snippet": {
       "publishedAt": "2024-08-04T15:00:50Z",
@@ -4769,15 +5008,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1479",
-      "likeCount": "44",
+      "viewCount": "1493",
+      "likeCount": "45",
       "favoriteCount": "0",
       "commentCount": "3"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "a2UAuUHpK77C-a2zQ4ocdV4-ljY",
+    "etag": "eUMQSOMzdTMTr02jcfReVJ2W4LA",
     "id": "-3txwKTHe4Y",
     "snippet": {
       "publishedAt": "2024-07-28T15:00:00Z",
@@ -4838,7 +5077,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "466",
+      "viewCount": "467",
       "likeCount": "11",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -4846,7 +5085,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "X69K8fw2Mt4RlHugcxe0LH6-kg4",
+    "etag": "s6GrMuZdfAHQlgZIFcYFDl4H590",
     "id": "TrYB4D_1flA",
     "snippet": {
       "publishedAt": "2024-07-21T16:00:32Z",
@@ -4905,15 +5144,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "248",
-      "likeCount": "17",
+      "viewCount": "250",
+      "likeCount": "18",
       "favoriteCount": "0",
-      "commentCount": "4"
+      "commentCount": "6"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "kXb2nS3x1afxP3ubSYiT8XMC1f0",
+    "etag": "LcG_PkNbjRFdJlc01wk2lGaFrMI",
     "id": "7IoXciSucw4",
     "snippet": {
       "publishedAt": "2023-10-14T22:00:04Z",
@@ -4966,7 +5205,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "228",
+      "viewCount": "229",
       "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -5105,7 +5344,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "FPoDou1Q4BFnwmx-2z8H6d-clTw",
+    "etag": "f6ol9KwHgL4EgF4oQOhtfLAZQD4",
     "id": "IrFS2e-4gqU",
     "snippet": {
       "publishedAt": "2021-11-07T11:00:06Z",
@@ -5165,15 +5404,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "457",
-      "likeCount": "16",
+      "viewCount": "459",
+      "likeCount": "17",
       "favoriteCount": "0",
       "commentCount": "1"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "-3Isykk7gFXvLLQRVA02nHtvapI",
+    "etag": "nxzTUwcQxs5qccqnmgv7bqtjqRc",
     "id": "mp_jSfUACrs",
     "snippet": {
       "publishedAt": "2021-10-17T19:00:58Z",
@@ -5232,7 +5471,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "235",
+      "viewCount": "236",
       "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "0"
