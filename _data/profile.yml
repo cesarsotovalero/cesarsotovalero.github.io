@@ -94,7 +94,7 @@ awards:
 stats:
   - { value: "30+", label: "research papers", url: "/publications" }
   - { value: "1,000+", label: "citations", url: "https://scholar.google.com/citations?user=jNBoowwAAAAJ" }
-  - { value: "17,000+", label: "LinkedIn followers", url: "https://www.linkedin.com/in/cesarsotovalero" }
+  - { value: "18,000+", label: "LinkedIn followers", url: "https://www.linkedin.com/in/cesarsotovalero" }
 
 # Conferences shown on the homepage ("Spoken at ...").
 venues:
@@ -109,7 +109,7 @@ facts:
   - "30+ research papers and 1,000+ citations on Google Scholar"
   - "Keynote speaker at Voxxed Days Zürich 2026; speaker at PyData Global, Jfokus, AI-fokus, Data Innovation Summit, FOSDEM, and ESEC/FSE"
   - "Author of DepClean, an open-source tool with 300+ GitHub stars"
-  - "17,000+ followers on LinkedIn, where he writes about applied AI for finance"
+  - "18,000+ followers on LinkedIn, where he writes about applied AI for finance"
 
 orcid: 0000-0003-0541-6411
 google_scholar: https://scholar.google.com/citations?user=jNBoowwAAAAJ
