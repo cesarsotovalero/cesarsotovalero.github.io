@@ -48,3 +48,8 @@
   img: dealmodel_logo.svg
   url: https://github.com/cesarsotovalero/dealmodel
   stars: cesarsotovalero/dealmodel?style=social
+- title: Scout
+  description: Scout turns a written investment thesis into a ranked, explained longlist of Norwegian private companies, tested on past private equity deals.
+  img: Scout_logo.svg
+  url: https://github.com/cesarsotovalero/scout
+  stars: cesarsotovalero/scout?style=social
