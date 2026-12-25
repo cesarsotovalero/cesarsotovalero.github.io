@@ -33,3 +33,13 @@
   img: BTR_logo.svg
   url: https://github.com/cesarsotovalero/btr-project
   stars: cesarsotovalero/btr-project?style=social
+- title: nordfilings
+  description: nordfilings turns the annual accounts of Nordic companies into statements you can check, with every number traced to the filed report.
+  img: nordfilings_logo.svg
+  url: https://github.com/cesarsotovalero/nordfilings
+  stars: cesarsotovalero/nordfilings?style=social
+- title: NordicFinBench
+  description: NordicFinBench tests how well AI models answer questions about real annual reports in Swedish.
+  img: NordicFinBench_logo.svg
+  url: https://github.com/cesarsotovalero/nordic-fin-bench
+  stars: cesarsotovalero/nordic-fin-bench?style=social
