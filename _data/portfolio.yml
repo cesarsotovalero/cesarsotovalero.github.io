@@ -43,3 +43,8 @@
   img: NordicFinBench_logo.svg
   url: https://github.com/cesarsotovalero/nordic-fin-bench
   stars: cesarsotovalero/nordic-fin-bench?style=social
+- title: dealmodel
+  description: dealmodel is a leveraged buyout (LBO) model that runs in your browser and exports to Excel with working formulas.
+  img: dealmodel_logo.svg
+  url: https://github.com/cesarsotovalero/dealmodel
+  stars: cesarsotovalero/dealmodel?style=social
