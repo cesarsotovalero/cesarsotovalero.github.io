@@ -28,4 +28,8 @@
   img: DepTrim_logo.svg
   url: https://github.com/castor-software/deptrim
   stars: castor-software/deptrim?style=social
-
+- title: BTR
+  description: BTR (Beat The Risk) is a hackathon prototype for credit risk assessment with AI agents and human oversight.
+  img: BTR_logo.svg
+  url: https://github.com/cesarsotovalero/btr-project
+  stars: cesarsotovalero/btr-project?style=social
