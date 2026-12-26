@@ -68,3 +68,8 @@
   img: CovenantLens_logo.svg
   url: https://github.com/cesarsotovalero/covenantlens
   stars: cesarsotovalero/covenantlens?style=social
+- title: CapitalLens
+  description: CapitalLens calculates what a loan costs a bank in capital under CRR3 and the Swedish floors, with the law behind every number.
+  img: CapitalLens_logo.svg
+  url: https://github.com/cesarsotovalero/capitallens
+  stars: cesarsotovalero/capitallens?style=social
