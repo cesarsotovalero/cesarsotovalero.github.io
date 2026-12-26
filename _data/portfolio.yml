@@ -63,3 +63,8 @@
   img: carry_logo.svg
   url: https://github.com/cesarsotovalero/carry
   stars: cesarsotovalero/carry?style=social
+- title: CovenantLens
+  description: CovenantLens calculates the covenants of a corporate bond the way its own contract defines them, and shows the words behind every number.
+  img: CovenantLens_logo.svg
+  url: https://github.com/cesarsotovalero/covenantlens
+  stars: cesarsotovalero/covenantlens?style=social
