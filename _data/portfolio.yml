@@ -53,3 +53,8 @@
   img: Scout_logo.svg
   url: https://github.com/cesarsotovalero/scout
   stars: cesarsotovalero/scout?style=social
+- title: DealGraph
+  description: DealGraph finds the risks in a company sale that no single document shows, and cites the clause behind each step.
+  img: DealGraph_logo.svg
+  url: https://github.com/cesarsotovalero/dealgraph
+  stars: cesarsotovalero/dealgraph?style=social
