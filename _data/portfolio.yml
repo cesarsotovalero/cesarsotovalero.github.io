@@ -73,3 +73,8 @@
   img: CapitalLens_logo.svg
   url: https://github.com/cesarsotovalero/capitallens
   stars: cesarsotovalero/capitallens?style=social
+- title: PortcoPulse
+  description: PortcoPulse reads the monthly Excel and PDF reports of a fund's companies, shows which one needs attention now, and traces every number to its source.
+  img: PortcoPulse_logo.svg
+  url: https://github.com/cesarsotovalero/portcopulse
+  stars: cesarsotovalero/portcopulse?style=social
