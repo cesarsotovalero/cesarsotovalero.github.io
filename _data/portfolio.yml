@@ -58,3 +58,13 @@
   img: DealGraph_logo.svg
   url: https://github.com/cesarsotovalero/dealgraph
   stars: cesarsotovalero/dealgraph?style=social
+- title: carry
+  description: carry turns the terms of a private equity fund, written as sentences, into fees, carried interest and returns, to the cent.
+  img: carry_logo.svg
+  url: https://github.com/cesarsotovalero/carry
+  stars: cesarsotovalero/carry?style=social
+- title: CovenantLens
+  description: CovenantLens calculates the covenants of a corporate bond the way its own contract defines them, and shows the words behind every number.
+  img: CovenantLens_logo.svg
+  url: https://github.com/cesarsotovalero/covenantlens
+  stars: cesarsotovalero/covenantlens?style=social
