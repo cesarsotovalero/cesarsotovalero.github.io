@@ -78,3 +78,8 @@
   img: PortcoPulse_logo.svg
   url: https://github.com/cesarsotovalero/portcopulse
   stars: cesarsotovalero/portcopulse?style=social
+- title: nordrates
+  description: nordrates calculates what it costs to leave a Swedish mortgage early, and the swap curves, bonds and risk of the market behind it.
+  img: nordrates_logo.svg
+  url: https://github.com/cesarsotovalero/nordrates
+  stars: cesarsotovalero/nordrates?style=social
