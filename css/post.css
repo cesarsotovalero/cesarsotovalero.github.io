@@ -100,6 +100,47 @@ html.nav-hidden .reading-progress {
   }
 }
 
+/* ---------- End-of-post support invitation ---------- */
+
+.post-support {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 48px 0;
+  padding: clamp(20px, 4vw, 32px);
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.post-support h2 {
+  margin: 0 0 8px;
+}
+
+.post-support p {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.post-support .home-button {
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .post-support {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+@media print {
+  .post-support {
+    display: none;
+  }
+}
+
 /* ---------- Previous / next posts ---------- */
 
 .post-pager {
