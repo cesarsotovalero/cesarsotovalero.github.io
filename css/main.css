@@ -4090,6 +4090,31 @@ pre .language-mermaid {
   /* Adds scrollbars if content is larger than the container */
 }
 
+/* Mermaid colors its diagrams for a light page. In dark mode, lighten what is drawn directly on the page
+   (lines, arrowheads, message text) and darken the group boxes, since arrows also cross them.
+   !important is needed because Mermaid scopes its own styles by id. */
+[data-theme="dark"] .language-mermaid .flowchart-link,
+[data-theme="dark"] .language-mermaid .arrowMarkerPath,
+[data-theme="dark"] .language-mermaid .lineWrapper line,
+[data-theme="dark"] .language-mermaid .messageLine0,
+[data-theme="dark"] .language-mermaid .messageLine1 {
+  stroke: var(--main-text-color) !important;
+}
+
+[data-theme="dark"] .language-mermaid marker *,
+[data-theme="dark"] .language-mermaid .messageText {
+  fill: var(--main-text-color) !important;
+}
+
+[data-theme="dark"] .language-mermaid .cluster rect {
+  fill: var(--card-background-color) !important;
+  stroke: #666 !important;
+}
+
+[data-theme="dark"] .language-mermaid .cluster span {
+  color: var(--main-text-color) !important;
+}
+
 /* ************** */
 /* LinkedIn cards */
 /* ************** */
