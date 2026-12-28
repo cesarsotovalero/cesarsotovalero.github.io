@@ -1,6 +1,6 @@
 {
   "kind": "youtube#channelListResponse",
-  "etag": "9B9Qkynf5mNO2jEpWxOQO6CLEFM",
+  "etag": "XXiwFfYY2dS0jm7RPAlgnXt9cUc",
   "pageInfo": {
     "totalResults": 1,
     "resultsPerPage": 5
@@ -8,11 +8,11 @@
   "items": [
     {
       "kind": "youtube#channel",
-      "etag": "2xgZNqyDfeGVzXCwAuJYczi4SsY",
+      "etag": "Fits6jD56u8H1DV8GTAxA-Ab9Gs",
       "id": "UCR4rI98w6-MqYoCS6jR9LGg",
       "snippet": {
         "title": "César Soto Valero",
-        "description": "I help engineers and organizations learn, build, and grow faster with AI. \n\n👉 If you like this channel, you can help by subscribing or sharing one of my videos with a friend. You can also support me through Ko-fi (link below). I really appreciate it!",
+        "description": "I’m César. I explain how AI changes the way software engineers build, test, and ship software.\n\nWhy do AI agents lose track of a task? What makes a good spec? How can faster coding slow a team down? I walk through research papers, real examples, and the trade-offs behind these questions.\n\nNew here? Start with “Start Here | AI for Software Engineers” on the Home tab. You’ll also find videos on computer science, research, and growing your career.\n\nRead my free guides on the blog. If a video saved you time, a coffee on Ko-fi helps me make the next one.\n",
         "customUrl": "@cesarsotovalero",
         "publishedAt": "2016-03-24T20:49:46Z",
         "thumbnails": {
@@ -35,15 +35,15 @@
         "defaultLanguage": "en",
         "localized": {
           "title": "César Soto Valero",
-          "description": "I help engineers and organizations learn, build, and grow faster with AI. \n\n👉 If you like this channel, you can help by subscribing or sharing one of my videos with a friend. You can also support me through Ko-fi (link below). I really appreciate it!"
+          "description": "I’m César. I explain how AI changes the way software engineers build, test, and ship software.\n\nWhy do AI agents lose track of a task? What makes a good spec? How can faster coding slow a team down? I walk through research papers, real examples, and the trade-offs behind these questions.\n\nNew here? Start with “Start Here | AI for Software Engineers” on the Home tab. You’ll also find videos on computer science, research, and growing your career.\n\nRead my free guides on the blog. If a video saved you time, a coffee on Ko-fi helps me make the next one.\n"
         },
         "country": "SE"
       },
       "statistics": {
-        "viewCount": "48865",
-        "subscriberCount": "687",
+        "viewCount": "50209",
+        "subscriberCount": "694",
         "hiddenSubscriberCount": false,
-        "videoCount": "75"
+        "videoCount": "77"
       }
     }
   ]

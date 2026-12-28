@@ -1,7 +1,169 @@
 [
   {
     "kind": "youtube#video",
-    "etag": "4DjLSRrPlk-PUc_htXqIBIkcE7w",
+    "etag": "mNQs4JNWx8_O8tZJYUUdRcVr4Y8",
+    "id": "abuaaPrGT_g",
+    "snippet": {
+      "publishedAt": "2026-12-26T14:00:07Z",
+      "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
+      "title": "The Value of Understanding in the Age of AI",
+      "description": "Your AI assistant writes a function in seconds. A month later, you find the same bug in three places. How much time did you save?\n\nI walk through three questions I ask when reviewing generated code. What happens when a loop runs a million times an hour? What if a payment fails after the order is saved? Why do the cart and checkout calculate shipping separately?\n\nThen try a small exercise this week. Pick a service you work on, draw its dependencies and ask what happens when one breaks.\n\nThe opening draws on several reports. GitClear describes 211 million changed lines [1]. Particula Tech discusses a 39% rise in churn in AI-heavy projects [2]. The eightfold figure refers to duplicated code blocks in the GitClear research summary [3].\n\n0:00 The AI Productivity Paradox\n1:27 The Productivity Trap\n3:36 The Rise of the Systems Thinker\n6:48 Which Skill Should You Invest In?\n\nSubscribe for more software engineering videos\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\nSources and credits\n• [1] AI Copilot Code Quality: 2025 Look Back at 12 Months of Data, GitClear https://www.gitclear.com/ai_assistant_code_quality_2025_research\n• [2] Tech & Mondragon (2026), Particula Tech https://particula.tech/blog/ai-code-churn-cloning-tech-debt-data-41-percent-generated\n• [3] Report Summary: GitClear AI Code Quality Research 2025, jonas.rs https://www.jonas.rs/2025/02/09/report-summary-gitclear-ai-code-quality-research-2025.html\n• [4] The Maintainability Gap: AI Code Quality in 2026, GitClear https://www.gitclear.com/the_ai_code_quality_maintainability_gap\n• [5] Claude Code by Anthropic | AI coding agent and assistant, Anthropic https://claude.com/product/claude-code\n• [6] Codex – OpenAI’s coding agent - Visual Studio Marketplace, marketplace.visualstudio.com https://marketplace.visualstudio.com/items?itemName=openai.chatgpt\n• [7] Atchison, Software Architecture Insights https://softwarearchitectureinsights.com/questions/is-ai-making-our-code-worse/\n• [8] Happy Path - Encyclopedia of Agentic Coding Patterns (2026), Encyclopedia of Agentic Coding Patterns https://aipatternbook.com/happy-path\n\nFootage\n• Video by Nicola Narracci on Pexels\n• Video by cottonbro studio on Pexels\n• Video by khanhhoangminh 3 on Pexels\n• Video by olenchic on Pixabay\n\nMusic\n• ‘Horizons’ by Scott Buckley – released under CC-BY 4.0. https://www.scottbuckley.com.au/library/horizons/ https://creativecommons.org/licenses/by/4.0/ (excerpt, levels and fades adjusted)\n• ‘Silhouette of War’ by Keys of Moon (Serjo De Lua) – https://keysofmoon.bandcamp.com/track/silhouette-of-war-dramatic-epic https://creativecommons.org/licenses/by-sa/4.0/ (excerpt, levels and fades adjusted)\n• ‘Rock Symphony’ (excerpt, levels and fades adjusted)\n\n#SoftwareEngineering #SystemsThinking #CodeQuality",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/abuaaPrGT_g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/abuaaPrGT_g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/abuaaPrGT_g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/abuaaPrGT_g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/abuaaPrGT_g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/abuaaPrGT_g/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      },
+      "channelTitle": "César Soto Valero",
+      "tags": [
+        "AI assistant",
+        "AI code generation",
+        "AI productivity paradox",
+        "GitClear",
+        "code quality",
+        "developer career",
+        "duplicated code",
+        "refactoring",
+        "software development",
+        "software engineering",
+        "systems thinking",
+        "technical debt"
+      ],
+      "categoryId": "28",
+      "liveBroadcastContent": "none",
+      "defaultLanguage": "en",
+      "localized": {
+        "title": "The Value of Understanding in the Age of AI",
+        "description": "Your AI assistant writes a function in seconds. A month later, you find the same bug in three places. How much time did you save?\n\nI walk through three questions I ask when reviewing generated code. What happens when a loop runs a million times an hour? What if a payment fails after the order is saved? Why do the cart and checkout calculate shipping separately?\n\nThen try a small exercise this week. Pick a service you work on, draw its dependencies and ask what happens when one breaks.\n\nThe opening draws on several reports. GitClear describes 211 million changed lines [1]. Particula Tech discusses a 39% rise in churn in AI-heavy projects [2]. The eightfold figure refers to duplicated code blocks in the GitClear research summary [3].\n\n0:00 The AI Productivity Paradox\n1:27 The Productivity Trap\n3:36 The Rise of the Systems Thinker\n6:48 Which Skill Should You Invest In?\n\nSubscribe for more software engineering videos\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\nSources and credits\n• [1] AI Copilot Code Quality: 2025 Look Back at 12 Months of Data, GitClear https://www.gitclear.com/ai_assistant_code_quality_2025_research\n• [2] Tech & Mondragon (2026), Particula Tech https://particula.tech/blog/ai-code-churn-cloning-tech-debt-data-41-percent-generated\n• [3] Report Summary: GitClear AI Code Quality Research 2025, jonas.rs https://www.jonas.rs/2025/02/09/report-summary-gitclear-ai-code-quality-research-2025.html\n• [4] The Maintainability Gap: AI Code Quality in 2026, GitClear https://www.gitclear.com/the_ai_code_quality_maintainability_gap\n• [5] Claude Code by Anthropic | AI coding agent and assistant, Anthropic https://claude.com/product/claude-code\n• [6] Codex – OpenAI’s coding agent - Visual Studio Marketplace, marketplace.visualstudio.com https://marketplace.visualstudio.com/items?itemName=openai.chatgpt\n• [7] Atchison, Software Architecture Insights https://softwarearchitectureinsights.com/questions/is-ai-making-our-code-worse/\n• [8] Happy Path - Encyclopedia of Agentic Coding Patterns (2026), Encyclopedia of Agentic Coding Patterns https://aipatternbook.com/happy-path\n\nFootage\n• Video by Nicola Narracci on Pexels\n• Video by cottonbro studio on Pexels\n• Video by khanhhoangminh 3 on Pexels\n• Video by olenchic on Pixabay\n\nMusic\n• ‘Horizons’ by Scott Buckley – released under CC-BY 4.0. https://www.scottbuckley.com.au/library/horizons/ https://creativecommons.org/licenses/by/4.0/ (excerpt, levels and fades adjusted)\n• ‘Silhouette of War’ by Keys of Moon (Serjo De Lua) – https://keysofmoon.bandcamp.com/track/silhouette-of-war-dramatic-epic https://creativecommons.org/licenses/by-sa/4.0/ (excerpt, levels and fades adjusted)\n• ‘Rock Symphony’ (excerpt, levels and fades adjusted)\n\n#SoftwareEngineering #SystemsThinking #CodeQuality"
+      },
+      "defaultAudioLanguage": "en"
+    },
+    "contentDetails": {
+      "duration": "PT9M6S",
+      "dimension": "2d",
+      "definition": "hd",
+      "caption": "true",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "statistics": {
+      "viewCount": "66",
+      "likeCount": "3",
+      "favoriteCount": "0",
+      "commentCount": "1"
+    }
+  },
+  {
+    "kind": "youtube#video",
+    "etag": "_frpyRyrskufymaUSKomaoYiW1o",
+    "id": "raabKh8Nrvs",
+    "snippet": {
+      "publishedAt": "2026-12-23T11:55:50Z",
+      "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
+      "title": "The AI Horizon Problem (Why Agents Get Lost)",
+      "description": "If an AI agent gets each step right 95% of the time, what are its chances of getting all 20 right? With independent steps, about 36%.\n\nI use a leaning tower, a debugging session and a simulated workplace to explain why an agent can lose its way on a long project. When the tests finally pass, how does it know which edit fixed the bug?\n\n0:00 Introduction\n1:40 The Compounding Cost of ‘Good Enough’\n4:13 The Credit Assignment Problem\n6:56 The Simulation Is Too Clean\n8:48 Closing\n\nThe 30% figure is the best baseline result reported in the cited TheAgentCompany study [6]. The 128-hour example is a projection. METR measures task duration using human completion times on a specific set of problems.\n\nSubscribe for more videos about AI and software engineering\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\nSources\n[1] Horizon effect in game search · wikipedia.org, en.wikipedia.org\nhttps://en.wikipedia.org/wiki/Horizon_effect\n\n[2] COMPASS, Wan et al. (2025), arXiv · arxiv.org\nhttps://arxiv.org/html/2510.08790v1\n\n[3] Horizon Reduction Makes RL Scalable · alphaxiv.org\nhttps://www.alphaxiv.org/abs/2506.04168\n\n[4] Long-horizon reliability · Schneider (2026), Multidisciplinary Digital Publishing Institute\nhttps://www.mdpi.com/3043-0097/1/2/10\n\n[5] Reward design · Yoshishinn (2026), Note（ノート）\nhttps://note.com/novel_fowl5247/n/ned0295a80f8c?hl=en\n\n[6] TheAgentCompany · Xu et al. (2024), arXiv.org\nhttps://arxiv.org/abs/2412.14161\n\n[7] TheAgentCompany on alphaXiv · alphaxiv.org\nhttps://www.alphaxiv.org/abs/2412.14161\n\nFurther reading\nMETR's task completion time horizons\nhttps://metr.org/time-horizons/\nCredit assignment in reinforcement learning\nhttps://www.baeldung.com/cs/credit-assignment-problem\nSinha et al., Measuring Long Horizon Execution in LLMs\nhttps://arxiv.org/abs/2509.09677\n\nFootage credits\nVideo by Dx21 on Pixabay · https://pixabay.com/videos/id-131159/\nVideo by Jakub Zerdzicki on Pexels · https://www.pexels.com/video/modern-programmer-s-workspace-with-code-display-34279733/\nVideo by Attila Pergel on Pexels · https://www.pexels.com/video/overworked-programmer-in-dimly-lit-room-33656654/\nVideo by KATRIN BOLOVTSOVA on Pexels · https://www.pexels.com/video/close-up-shot-of-a-person-putting-pin-on-the-corkboard-6100411/\nVideo by KHỈ SAY ĐU on Pexels · https://www.pexels.com/video/aerial-view-of-small-boat-in-vast-ocean-34899948/\n\nMusic\n• ‘Horizons’ by Scott Buckley – released under CC-BY 4.0. https://www.scottbuckley.com.au/library/horizons/ https://creativecommons.org/licenses/by/4.0/ (excerpt, levels and fades adjusted)\n• ‘Silhouette of War’ by Keys of Moon (Serjo De Lua) – https://keysofmoon.bandcamp.com/track/silhouette-of-war-dramatic-epic https://creativecommons.org/licenses/by-sa/4.0/ (excerpt, levels and fades adjusted)\n• ‘Rock Symphony’ (excerpt, levels and fades adjusted)\n\n#AIAgents #AIHorizonProblem #ReinforcementLearning",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/raabKh8Nrvs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/raabKh8Nrvs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/raabKh8Nrvs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/raabKh8Nrvs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/raabKh8Nrvs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/raabKh8Nrvs/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      },
+      "channelTitle": "César Soto Valero",
+      "tags": [
+        "AI agents",
+        "AI development",
+        "AI horizon problem",
+        "AI limitations",
+        "AI reliability",
+        "LLMs",
+        "TheAgentCompany",
+        "autonomous agents",
+        "compounding error",
+        "credit assignment",
+        "long-horizon tasks",
+        "reinforcement learning"
+      ],
+      "categoryId": "28",
+      "liveBroadcastContent": "none",
+      "defaultLanguage": "en",
+      "localized": {
+        "title": "The AI Horizon Problem (Why Agents Get Lost)",
+        "description": "If an AI agent gets each step right 95% of the time, what are its chances of getting all 20 right? With independent steps, about 36%.\n\nI use a leaning tower, a debugging session and a simulated workplace to explain why an agent can lose its way on a long project. When the tests finally pass, how does it know which edit fixed the bug?\n\n0:00 Introduction\n1:40 The Compounding Cost of ‘Good Enough’\n4:13 The Credit Assignment Problem\n6:56 The Simulation Is Too Clean\n8:48 Closing\n\nThe 30% figure is the best baseline result reported in the cited TheAgentCompany study [6]. The 128-hour example is a projection. METR measures task duration using human completion times on a specific set of problems.\n\nSubscribe for more videos about AI and software engineering\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\nSources\n[1] Horizon effect in game search · wikipedia.org, en.wikipedia.org\nhttps://en.wikipedia.org/wiki/Horizon_effect\n\n[2] COMPASS, Wan et al. (2025), arXiv · arxiv.org\nhttps://arxiv.org/html/2510.08790v1\n\n[3] Horizon Reduction Makes RL Scalable · alphaxiv.org\nhttps://www.alphaxiv.org/abs/2506.04168\n\n[4] Long-horizon reliability · Schneider (2026), Multidisciplinary Digital Publishing Institute\nhttps://www.mdpi.com/3043-0097/1/2/10\n\n[5] Reward design · Yoshishinn (2026), Note（ノート）\nhttps://note.com/novel_fowl5247/n/ned0295a80f8c?hl=en\n\n[6] TheAgentCompany · Xu et al. (2024), arXiv.org\nhttps://arxiv.org/abs/2412.14161\n\n[7] TheAgentCompany on alphaXiv · alphaxiv.org\nhttps://www.alphaxiv.org/abs/2412.14161\n\nFurther reading\nMETR's task completion time horizons\nhttps://metr.org/time-horizons/\nCredit assignment in reinforcement learning\nhttps://www.baeldung.com/cs/credit-assignment-problem\nSinha et al., Measuring Long Horizon Execution in LLMs\nhttps://arxiv.org/abs/2509.09677\n\nFootage credits\nVideo by Dx21 on Pixabay · https://pixabay.com/videos/id-131159/\nVideo by Jakub Zerdzicki on Pexels · https://www.pexels.com/video/modern-programmer-s-workspace-with-code-display-34279733/\nVideo by Attila Pergel on Pexels · https://www.pexels.com/video/overworked-programmer-in-dimly-lit-room-33656654/\nVideo by KATRIN BOLOVTSOVA on Pexels · https://www.pexels.com/video/close-up-shot-of-a-person-putting-pin-on-the-corkboard-6100411/\nVideo by KHỈ SAY ĐU on Pexels · https://www.pexels.com/video/aerial-view-of-small-boat-in-vast-ocean-34899948/\n\nMusic\n• ‘Horizons’ by Scott Buckley – released under CC-BY 4.0. https://www.scottbuckley.com.au/library/horizons/ https://creativecommons.org/licenses/by/4.0/ (excerpt, levels and fades adjusted)\n• ‘Silhouette of War’ by Keys of Moon (Serjo De Lua) – https://keysofmoon.bandcamp.com/track/silhouette-of-war-dramatic-epic https://creativecommons.org/licenses/by-sa/4.0/ (excerpt, levels and fades adjusted)\n• ‘Rock Symphony’ (excerpt, levels and fades adjusted)\n\n#AIAgents #AIHorizonProblem #ReinforcementLearning"
+      },
+      "defaultAudioLanguage": "en"
+    },
+    "contentDetails": {
+      "duration": "PT11M4S",
+      "dimension": "2d",
+      "definition": "hd",
+      "caption": "true",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "statistics": {
+      "viewCount": "130",
+      "likeCount": "3",
+      "favoriteCount": "0",
+      "commentCount": "1"
+    }
+  },
+  {
+    "kind": "youtube#video",
+    "etag": "QgFbMPi3QTiJAL2B7OOBmCszIQI",
     "id": "ttgteGPebgw",
     "snippet": {
       "publishedAt": "2026-12-20T13:00:02Z",
@@ -74,15 +236,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "21",
-      "likeCount": "4",
+      "viewCount": "412",
+      "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "0"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "6TY8TcS6VTgNBaZps7sN4Dx2-WI",
+    "etag": "aER7w-O8Py7jfcY1-aEP5ZkM8uc",
     "id": "FBHSdg4xrG0",
     "snippet": {
       "publishedAt": "2026-12-19T08:00:31Z",
@@ -151,7 +313,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "38",
+      "viewCount": "83",
       "likeCount": "3",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -159,7 +321,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "GWv98h8j2QRM6saa7hIWGORb3Hk",
+    "etag": "9GmMU5-64syWhNyRC5QMroe-U1E",
     "id": "318oGUat3Lc",
     "snippet": {
       "publishedAt": "2026-12-16T11:00:07Z",
@@ -232,20 +394,20 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "75",
-      "likeCount": "3",
+      "viewCount": "92",
+      "likeCount": "4",
       "favoriteCount": "0",
-      "commentCount": "0"
+      "commentCount": "2"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "CTGvyG9ZUt3MBfELstqnPM5By4Y",
+    "etag": "kLfuei8WE1s-inG3qwPYA5xa88E",
     "id": "jM9t0Tku-OA",
     "snippet": {
       "publishedAt": "2026-12-13T10:51:38Z",
       "channelId": "UCR4rI98w6-MqYoCS6jR9LGg",
-      "title": "Why 'Will AI Take My Job?' Is The Wrong Question",
+      "title": "The End of Programming (As We Know It)",
       "description": "AI code generation is delivering massive productivity gains, yet it often produces buggy and insecure code. This paradox is causing anxiety for developers everywhere, but it also signals an inevitable shift in the industry. To understand why this is happening, we must see AI not as a replacement for developers, but as the next logical step in the history of programming abstraction—a tool that changes the nature of the job itself.\n\nThis video covers:\n→ Why AI is the logical continuation of a 70-year trend in programming abstraction.\n→ The economic and technical feedback loop that makes mass AI adoption inevitable.\n→ A concrete example of a human-AI partnership for developing a new feature.\n→ The primary risks of over-reliance on AI, including skill atrophy and code homogeneity.\n→ Which skills—like system design and critical validation—are now more valuable than ever.\n\nThis video is for software engineers and developers who are concerned about the impact of AI on their careers and want to understand how to adapt and thrive in the new era of software development.\n\n✨ 𝗦𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 for practical insights on AI and software engineering that go beyond the hype:\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n#SoftwareEngineering #AI #Programming #FutureOfCode #Developer #TechTrends #LLM #CodeGeneration #SoftwareDevelopment\n\nChapters:\n0:00 Introduction\n1:13 The Abstraction Ladder\n3:02 The NEW RULES of the GAME\n6:08 Example\n8:44 The RISKS of Over-reliance\n10:49 The REAL JOB: Architect, Critic, and Validator\n11:55 Closing\n\nSources:\n• medium.com https://medium.com/@sreekanthpyatagouda/the-evolution-of-programming-languages-from-punch-cards-to-modern-code-afa752a6b4ae\n• Donovan (2025), Quantum Zeitgeist https://quantumzeitgeist.com/from-punch-cards-to-python-the-evolution-of-programming-languages/\n• Peng et al. (2023), Microsoft Research https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/\n• Learn · Property-based and metamorphic testing · Notedra, Notedra https://notedra.com/software-engineering/CSE13B_property_testing/learn\n• Editorial (2026), Make Tech Easier Editorial https://maketecheasier.com/a-65-year-old-programming-language-called-cobol-still-quietly-processes-over-3-trillion-in-banking-transactions-every-single-day-and-because-the-original-engineers-are-rapidly-retiring-ban/\n• Claude Code by Anthropic | AI coding agent and assistant, Anthropic https://claude.com/product/claude-code\n\nB-roll:\n• Video by Attila Pergel on Pexels\n• Video by RDNE Stock project on Pexels\n• Video by Jakub Zerdzicki on Pexels\n• Video by ALL IZ Well on Pexels",
       "thumbnails": {
         "default": {
@@ -299,7 +461,7 @@
       "liveBroadcastContent": "none",
       "defaultLanguage": "en",
       "localized": {
-        "title": "Why 'Will AI Take My Job?' Is The Wrong Question",
+        "title": "The End of Programming (As We Know It)",
         "description": "AI code generation is delivering massive productivity gains, yet it often produces buggy and insecure code. This paradox is causing anxiety for developers everywhere, but it also signals an inevitable shift in the industry. To understand why this is happening, we must see AI not as a replacement for developers, but as the next logical step in the history of programming abstraction—a tool that changes the nature of the job itself.\n\nThis video covers:\n→ Why AI is the logical continuation of a 70-year trend in programming abstraction.\n→ The economic and technical feedback loop that makes mass AI adoption inevitable.\n→ A concrete example of a human-AI partnership for developing a new feature.\n→ The primary risks of over-reliance on AI, including skill atrophy and code homogeneity.\n→ Which skills—like system design and critical validation—are now more valuable than ever.\n\nThis video is for software engineers and developers who are concerned about the impact of AI on their careers and want to understand how to adapt and thrive in the new era of software development.\n\n✨ 𝗦𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 for practical insights on AI and software engineering that go beyond the hype:\nhttps://www.youtube.com/@cesarsotovalero?sub_confirmation=1\n\n#SoftwareEngineering #AI #Programming #FutureOfCode #Developer #TechTrends #LLM #CodeGeneration #SoftwareDevelopment\n\nChapters:\n0:00 Introduction\n1:13 The Abstraction Ladder\n3:02 The NEW RULES of the GAME\n6:08 Example\n8:44 The RISKS of Over-reliance\n10:49 The REAL JOB: Architect, Critic, and Validator\n11:55 Closing\n\nSources:\n• medium.com https://medium.com/@sreekanthpyatagouda/the-evolution-of-programming-languages-from-punch-cards-to-modern-code-afa752a6b4ae\n• Donovan (2025), Quantum Zeitgeist https://quantumzeitgeist.com/from-punch-cards-to-python-the-evolution-of-programming-languages/\n• Peng et al. (2023), Microsoft Research https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/\n• Learn · Property-based and metamorphic testing · Notedra, Notedra https://notedra.com/software-engineering/CSE13B_property_testing/learn\n• Editorial (2026), Make Tech Easier Editorial https://maketecheasier.com/a-65-year-old-programming-language-called-cobol-still-quietly-processes-over-3-trillion-in-banking-transactions-every-single-day-and-because-the-original-engineers-are-rapidly-retiring-ban/\n• Claude Code by Anthropic | AI coding agent and assistant, Anthropic https://claude.com/product/claude-code\n\nB-roll:\n• Video by Attila Pergel on Pexels\n• Video by RDNE Stock project on Pexels\n• Video by Jakub Zerdzicki on Pexels\n• Video by ALL IZ Well on Pexels"
       },
       "defaultAudioLanguage": "en"
@@ -314,15 +476,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "130",
-      "likeCount": "4",
+      "viewCount": "145",
+      "likeCount": "5",
       "favoriteCount": "0",
       "commentCount": "1"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "yBjIfjEAqGkGmqVpexY3gpAiClc",
+    "etag": "Glr5NAnDuuPmryhYkvpqDaMOzfI",
     "id": "DyhxEchY0JQ",
     "snippet": {
       "publishedAt": "2026-12-12T09:48:39Z",
@@ -395,15 +557,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "364",
-      "likeCount": "8",
+      "viewCount": "379",
+      "likeCount": "9",
       "favoriteCount": "0",
       "commentCount": "0"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "RuBiaNniIw_0q77dyD1QZAZD5W8",
+    "etag": "S1buOpGNb-tvYeRgnjEDE95X1H8",
     "id": "70ewfCTVFmY",
     "snippet": {
       "publishedAt": "2026-12-07T13:10:03Z",
@@ -478,7 +640,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "243",
+      "viewCount": "248",
       "likeCount": "4",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -486,7 +648,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "PJGONSREP-NdHaKLfabXdpd2geg",
+    "etag": "X0OQ-CFNSOrBmWk5ELAsDQt_2lc",
     "id": "CETi7pkEiDk",
     "snippet": {
       "publishedAt": "2026-12-06T09:21:20Z",
@@ -545,15 +707,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "929",
-      "likeCount": "15",
+      "viewCount": "1419",
+      "likeCount": "27",
       "favoriteCount": "0",
       "commentCount": "1"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "L4pkkN0naBsHk0dMCd3aYUK9VgM",
+    "etag": "WFzRi8MRQ4tos2dFE5UkntK_oBo",
     "id": "hVw8Od02adM",
     "snippet": {
       "publishedAt": "2026-12-06T08:56:29Z",
@@ -612,7 +774,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "255",
+      "viewCount": "258",
       "likeCount": "9",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -620,7 +782,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "zxqESjBCb3HfVceBBJEwn0Xra6Q",
+    "etag": "24GXbOfvVDoBTwHE8L5uIV_zLos",
     "id": "GOGs4z0X0AA",
     "snippet": {
       "publishedAt": "2026-12-06T08:43:06Z",
@@ -679,7 +841,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "88",
+      "viewCount": "89",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -687,7 +849,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "9IMeVzVNEnfxwUt-LLYZ_qHffvE",
+    "etag": "4soMFNfryHrH8Nk5wJ_el3X7ZU8",
     "id": "N-pwTBPjAvs",
     "snippet": {
       "publishedAt": "2026-12-05T21:05:11Z",
@@ -746,7 +908,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "55",
+      "viewCount": "57",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -754,7 +916,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "Zbl7rth0NfOzcKvYBqJQJ8anWns",
+    "etag": "bl-WSnxo7NLv-ep-tupTC7HUheg",
     "id": "MSlRpcKbYfA",
     "snippet": {
       "publishedAt": "2026-12-05T21:02:47Z",
@@ -813,7 +975,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "40",
+      "viewCount": "41",
       "likeCount": "1",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -821,7 +983,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "ZMstg8MVqCkBANfLik_rgg-KowU",
+    "etag": "4U0nEy807pSraYnDIqkRvaCHjkE",
     "id": "i0ZzlXjDRw8",
     "snippet": {
       "publishedAt": "2026-12-05T20:59:57Z",
@@ -880,15 +1042,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "227",
-      "likeCount": "1",
+      "viewCount": "230",
+      "likeCount": "2",
       "favoriteCount": "0",
       "commentCount": "0"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "2AkgwFVl6zmyouswWYcCURg0zXo",
+    "etag": "GARRJEXy8YFdXNqrqGdpEwclga8",
     "id": "l5svfAyzNYU",
     "snippet": {
       "publishedAt": "2026-12-05T20:58:10Z",
@@ -947,7 +1109,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "4",
+      "viewCount": "6",
       "likeCount": "0",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -955,7 +1117,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "8NgRQ2uY0TJogjFHfRKSJ1e5sVY",
+    "etag": "uRABN_FT7W8ykCUT7kZxEL8e6Z0",
     "id": "96vLXflJjlY",
     "snippet": {
       "publishedAt": "2026-12-05T20:56:29Z",
@@ -1014,7 +1176,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "68",
+      "viewCount": "72",
       "likeCount": "2",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -1022,7 +1184,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "DwzBu_dvlJylQd9IjTOWRttHulg",
+    "etag": "7E30q6Vy3rQQvDqdcOMYJNNN9oo",
     "id": "6QDBi09WwBE",
     "snippet": {
       "publishedAt": "2026-12-05T20:54:34Z",
@@ -1081,7 +1243,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1195",
+      "viewCount": "1210",
       "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -1089,7 +1251,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "A4mm2oVXuGErG6Xm3csNV1ce6F8",
+    "etag": "HbVO9_ovAegjEVVya3R3ICnOmII",
     "id": "cjxHTdyDXiI",
     "snippet": {
       "publishedAt": "2026-12-05T20:54:07Z",
@@ -1148,7 +1310,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "128",
+      "viewCount": "129",
       "likeCount": "2",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -1156,7 +1318,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "SN7sINM37NQFmUyPZefLv0CbaOI",
+    "etag": "F2k8oJkFx1jpm7iiULXnYRvH59g",
     "id": "1ncyy4wiGwI",
     "snippet": {
       "publishedAt": "2026-12-05T20:52:05Z",
@@ -1215,7 +1377,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "40",
+      "viewCount": "43",
       "likeCount": "0",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -1223,7 +1385,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "eS93JM2J4eWkpq0mL6phurbU36Q",
+    "etag": "7Ujm_Ev5HCWSnR6XyD0p9DbO2zA",
     "id": "p3oYUOcYzWs",
     "snippet": {
       "publishedAt": "2026-12-05T20:53:00Z",
@@ -1282,7 +1444,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "45",
+      "viewCount": "46",
       "likeCount": "0",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -1290,7 +1452,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "_iSH-z-4tudUVob2gaPAX_aSA2s",
+    "etag": "Vk48wn8_tn5A1ZkffjfbeYx3MHc",
     "id": "R9MXRv8I0ts",
     "snippet": {
       "publishedAt": "2026-12-05T20:52:40Z",
@@ -1349,7 +1511,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "499",
+      "viewCount": "500",
       "likeCount": "5",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1357,7 +1519,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "OH1uT2gywBLd261ciurKDiWVJhk",
+    "etag": "JKqxNdsatCbVtrxVCyATI6EeyWk",
     "id": "Y_JX0C5sAEo",
     "snippet": {
       "publishedAt": "2026-09-10T04:59:45Z",
@@ -1411,7 +1573,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "454",
+      "viewCount": "455",
       "likeCount": "13",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -1419,7 +1581,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "-3mbKHJE0a_Wom4q0_IlX1PlkFU",
+    "etag": "leMNTC9970H5G4QdA410-_AvM24",
     "id": "OdJjEIthtzg",
     "snippet": {
       "publishedAt": "2026-08-21T22:00:09Z",
@@ -1478,7 +1640,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "771",
+      "viewCount": "774",
       "likeCount": "13",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -1486,7 +1648,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "tupHvdv5maod7U9tHrKF2qRO1oc",
+    "etag": "8w1TDFRAGgIyBJIqKN8LZa9A6uU",
     "id": "BvGnN4aQfA8",
     "snippet": {
       "publishedAt": "2026-08-17T16:28:39Z",
@@ -1558,7 +1720,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "148",
+      "viewCount": "149",
       "likeCount": "7",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1566,7 +1728,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "rHO7BDHAhSPLCYnBCFVBAaIMlYI",
+    "etag": "Vd51iIxNYXCTJU3vaf_MeVJ6oIg",
     "id": "HTD9rLL3OAo",
     "snippet": {
       "publishedAt": "2026-08-11T20:45:13Z",
@@ -1640,7 +1802,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "191",
+      "viewCount": "192",
       "likeCount": "7",
       "favoriteCount": "0",
       "commentCount": "0"
@@ -1648,7 +1810,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "iKkfesSfTUdRTwaEU4QBAb419oo",
+    "etag": "EKIQweeMO-CPe4MWSjIfByGRzxU",
     "id": "mZLdO8_Q2m8",
     "snippet": {
       "publishedAt": "2026-08-01T12:00:19Z",
@@ -1728,7 +1890,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "kxEofZ3YolC12lC0aE7x8djcOwI",
+    "etag": "gicYuBLxvO6Zsfts-Wcx-TgLJcw",
     "id": "NVpm5I2KSRE",
     "snippet": {
       "publishedAt": "2026-07-25T16:13:47Z",
@@ -1799,7 +1961,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "611",
+      "viewCount": "618",
       "likeCount": "16",
       "favoriteCount": "0",
       "commentCount": "6"
@@ -1807,7 +1969,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "4yEuBCW6DSodDGKayipAjGZvFPo",
+    "etag": "cfA6LcPSnHxRPSJRL1pMYZT97xE",
     "id": "-322bwe4oNQ",
     "snippet": {
       "publishedAt": "2026-07-19T12:16:28Z",
@@ -1880,7 +2042,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "261",
+      "viewCount": "262",
       "likeCount": "6",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -1888,7 +2050,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "9lVmdxZfXvdF-0elKVtQZ6qoRrs",
+    "etag": "mpLdUsF18Ev3K3luD1PkdmhBzfw",
     "id": "oXu4iAhuM04",
     "snippet": {
       "publishedAt": "2026-07-09T17:30:19Z",
@@ -1969,7 +2131,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "6XG-vCL9hR9oEr0wz2nWPTZfEGg",
+    "etag": "9xP5ovwfU6QaOGziDVo9EKzXr9g",
     "id": "t9pFgvFLxV0",
     "snippet": {
       "publishedAt": "2026-07-03T15:00:39Z",
@@ -2042,7 +2204,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "128",
+      "viewCount": "129",
       "likeCount": "3",
       "favoriteCount": "0",
       "commentCount": "5"
@@ -2050,7 +2212,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "-Ol154DAfMScn_d2NdmLSX_ZNNI",
+    "etag": "7Hsd3Z96-ehCAS6L8vg6d0shlVo",
     "id": "Wq4VX-9wzFo",
     "snippet": {
       "publishedAt": "2026-06-24T15:20:15Z",
@@ -2128,7 +2290,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "OJJyJfQVOEBYRTQSOJG9XWsp_jI",
+    "etag": "czMQ7wUhqXU7Uc-XzXJBp06bsfs",
     "id": "oLu-KGJ_x0E",
     "snippet": {
       "publishedAt": "2026-06-20T08:30:46Z",
@@ -2197,7 +2359,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "511",
+      "viewCount": "517",
       "likeCount": "11",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -2205,7 +2367,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "55I606xRZ2DrNg8gCoG1z-PyjbI",
+    "etag": "icmC_hUoGHY2a8vBZIL83RjoWCE",
     "id": "Ikk2f0gEPuY",
     "snippet": {
       "publishedAt": "2026-06-06T19:11:28Z",
@@ -2274,7 +2436,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "210",
+      "viewCount": "211",
       "likeCount": "4",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -2282,7 +2444,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "QhKQ5z9KC4hWfpardeLelrSdzLk",
+    "etag": "yT4hg8zLly2CsyHRrDYfoysCPKQ",
     "id": "VO5gC3RakSk",
     "snippet": {
       "publishedAt": "2026-05-24T14:46:16Z",
@@ -2336,7 +2498,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "278",
+      "viewCount": "280",
       "likeCount": "3",
       "favoriteCount": "0",
       "commentCount": "1"
@@ -2497,7 +2659,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "UZHQmlfy1d1I55git6-xiRZbo2Y",
+    "etag": "vdHebQx5tgss2e1AEDMjHm80fr0",
     "id": "rGspkFASp8k",
     "snippet": {
       "publishedAt": "2026-04-29T14:45:07Z",
@@ -2669,7 +2831,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "n_KnpuN8GzIQinKv_f7ZPM7ICJg",
+    "etag": "U_3W6c1poZTFypLEEH8vBxZs-kg",
     "id": "gxlFNuoFRPw",
     "snippet": {
       "publishedAt": "2026-04-21T12:45:57Z",
@@ -2740,7 +2902,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1004",
+      "viewCount": "1007",
       "likeCount": "18",
       "favoriteCount": "0",
       "commentCount": "9"
@@ -2748,7 +2910,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "oEiQIKvaLeqqd0OoSnHk_Ae5CYg",
+    "etag": "SlSUepD8b7796pp5A1tSjJPHXYc",
     "id": "Avngm8d2X6I",
     "snippet": {
       "publishedAt": "2026-04-14T22:00:00Z",
@@ -2818,7 +2980,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "74",
+      "viewCount": "76",
       "likeCount": "3",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -2826,7 +2988,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "nyqV4bw--FuYIvH2aAXgJvspOIc",
+    "etag": "OMlFD-F7NjefNxMjwFQj2e4f0a8",
     "id": "zyEWaN66ljE",
     "snippet": {
       "publishedAt": "2026-04-06T12:31:09Z",
@@ -2904,7 +3066,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "304",
+      "viewCount": "305",
       "likeCount": "15",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -2912,7 +3074,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "aLc4KqvA72x6qLWCSjGuj-ySQDc",
+    "etag": "8cSzqT7wAOBC5OjPNiM5OBtjyfk",
     "id": "s-s_jlTwCVE",
     "snippet": {
       "publishedAt": "2026-02-28T17:31:59Z",
@@ -2981,7 +3143,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "544",
+      "viewCount": "545",
       "likeCount": "17",
       "favoriteCount": "0",
       "commentCount": "5"
@@ -2989,7 +3151,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "Jg8A8Mnu8Kjbmoj86QT1LAsKMzY",
+    "etag": "xRrFRHdU7yldVEfN9DY_FyqRk1Y",
     "id": "iXxARSrgCKI",
     "snippet": {
       "publishedAt": "2026-02-20T19:59:19Z",
@@ -3057,7 +3219,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1174",
+      "viewCount": "1182",
       "likeCount": "23",
       "favoriteCount": "0",
       "commentCount": "2"
@@ -3301,7 +3463,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "s-pScy7A5cn-mN5hdQff9orgZNQ",
+    "etag": "gl0wyUdoIeZ2j5R4HESK-_Y0VKE",
     "id": "cCh5GKsipAM",
     "snippet": {
       "publishedAt": "2026-01-24T13:42:15Z",
@@ -3383,7 +3545,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "282",
+      "viewCount": "283",
       "likeCount": "10",
       "favoriteCount": "0",
       "commentCount": "11"
@@ -3391,7 +3553,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "Lw9rn9lG-NcTjWUI3hsvx2QbIDE",
+    "etag": "FF-Y3UKTgYJOFO6pCDVuMeYzHgo",
     "id": "maIBlxGubeI",
     "snippet": {
       "publishedAt": "2026-01-17T13:17:46Z",
@@ -3471,7 +3633,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "7700",
+      "viewCount": "7703",
       "likeCount": "135",
       "favoriteCount": "0",
       "commentCount": "23"
@@ -3742,7 +3904,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "_bewpkJFQp2O9D3Zv7vxwa4Vqhk",
+    "etag": "lW462zERshv_wd3OVETvTHbMob0",
     "id": "AM6Us--nDRo",
     "snippet": {
       "publishedAt": "2025-11-22T13:59:31Z",
@@ -3821,7 +3983,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1206",
+      "viewCount": "1208",
       "likeCount": "44",
       "favoriteCount": "0",
       "commentCount": "11"
@@ -3829,7 +3991,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "K8YbFiGWbcsSuyM3ngumtgaYJ_0",
+    "etag": "F9plDEcDQOFkhQpns8IVRhKM52o",
     "id": "756pgcDQO5E",
     "snippet": {
       "publishedAt": "2025-10-26T13:46:09Z",
@@ -3910,7 +4072,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "272",
+      "viewCount": "273",
       "likeCount": "19",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -3918,7 +4080,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "9xPWsYanW2vdgQIlCJsFcnGJdq8",
+    "etag": "bQpgwBR0sZ7E1Zr2I9F1ZwZYPaY",
     "id": "Hd04NJej9iE",
     "snippet": {
       "publishedAt": "2025-10-19T15:38:38Z",
@@ -3999,7 +4161,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "260",
+      "viewCount": "261",
       "likeCount": "12",
       "favoriteCount": "0",
       "commentCount": "4"
@@ -4007,7 +4169,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "x3xWdCIcUsGQRF2bN3FGGdcOzNE",
+    "etag": "q9Y1E2OIGVFB8fMqect6MiRDyAg",
     "id": "RgzeESzBa4Y",
     "snippet": {
       "publishedAt": "2025-09-22T05:09:32Z",
@@ -4082,8 +4244,8 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "4461",
-      "likeCount": "154",
+      "viewCount": "4526",
+      "likeCount": "155",
       "favoriteCount": "0",
       "commentCount": "33"
     }
@@ -4432,7 +4594,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "hmXyHV6vHl7yND9RcEmRB_zzeAY",
+    "etag": "rtL8fb512d0BdXQLhh6ZE82uU1M",
     "id": "GRd2nxNTZDI",
     "snippet": {
       "publishedAt": "2024-11-30T07:00:08Z",
@@ -4753,7 +4915,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "Y0ZO_K1rOlURmQQncMQsTHRdm-w",
+    "etag": "RtOZwP_xg_DwC8SOiYIOkmeduDs",
     "id": "N7pY8VAt6g4",
     "snippet": {
       "publishedAt": "2024-09-22T14:00:29Z",
@@ -4815,14 +4977,14 @@
     },
     "statistics": {
       "viewCount": "12965",
-      "likeCount": "640",
+      "likeCount": "639",
       "favoriteCount": "0",
       "commentCount": "304"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "QGAcA3ei_ND1qc4UohKxf-E8Ti4",
+    "etag": "IUIe72Gd5UN2ntIjvheCYJyRw5k",
     "id": "DqL3-bnSCy0",
     "snippet": {
       "publishedAt": "2024-09-14T15:00:10Z",
@@ -4884,7 +5046,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1263",
+      "viewCount": "1265",
       "likeCount": "65",
       "favoriteCount": "0",
       "commentCount": "37"
@@ -4892,7 +5054,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "hnvRF2hVVw5DVpzrC6CeZu8NSvA",
+    "etag": "_zimOGP3MO1FuoITlb53zI_MduM",
     "id": "k31h3hoV-Us",
     "snippet": {
       "publishedAt": "2024-08-11T15:00:41Z",
@@ -4946,15 +5108,15 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "401",
-      "likeCount": "9",
+      "viewCount": "405",
+      "likeCount": "10",
       "favoriteCount": "0",
       "commentCount": "3"
     }
   },
   {
     "kind": "youtube#video",
-    "etag": "hxvHlgahnEfHmE3n-8JCWtOh9Tk",
+    "etag": "MRu_cs2cVUD8NDopILBgUgq4eIQ",
     "id": "jdnWhkgA_rM",
     "snippet": {
       "publishedAt": "2024-08-04T15:00:50Z",
@@ -5008,7 +5170,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "1493",
+      "viewCount": "1509",
       "likeCount": "45",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -5016,7 +5178,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "eUMQSOMzdTMTr02jcfReVJ2W4LA",
+    "etag": "CpSZDSr9SIefo_G9exbpqePNctI",
     "id": "-3txwKTHe4Y",
     "snippet": {
       "publishedAt": "2024-07-28T15:00:00Z",
@@ -5077,7 +5239,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "467",
+      "viewCount": "469",
       "likeCount": "11",
       "favoriteCount": "0",
       "commentCount": "3"
@@ -5085,7 +5247,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "s6GrMuZdfAHQlgZIFcYFDl4H590",
+    "etag": "NZVzwnY-tLsMlUeIrJXKQvMwIgo",
     "id": "TrYB4D_1flA",
     "snippet": {
       "publishedAt": "2024-07-21T16:00:32Z",
@@ -5144,7 +5306,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "250",
+      "viewCount": "252",
       "likeCount": "18",
       "favoriteCount": "0",
       "commentCount": "6"
@@ -5152,7 +5314,7 @@
   },
   {
     "kind": "youtube#video",
-    "etag": "LcG_PkNbjRFdJlc01wk2lGaFrMI",
+    "etag": "5V3had9hI3u_lyRcPJ64WZPc3Fg",
     "id": "7IoXciSucw4",
     "snippet": {
       "publishedAt": "2023-10-14T22:00:04Z",
@@ -5193,7 +5355,8 @@
       "localized": {
         "title": "Preventing Software Supply Chain Attacks With Dependency Management Best Practices",
         "description": "Talk at SEB's Tech Day in Arenastaden Stockholm, September 2023\n\n# Takeaways\n\n* Software supply chain attacks are real.\n* There are ways to prevent and mitigate this particular threat.\n* You can start by knowing your dependencies, updating, and cleaning them.\n\nMy Blog: https://www.cesarsotovalero.net/blog\nMy GitHub: https://github.com/cesarsotovalero\nMy Twitter: https://twitter.com/cesarsotovalero\nMy LinkedIn: https://www.linkedin.com/in/cesarsotovalero\n\n#softwaredevelopment #vulnerabilities #dependencies"
-      }
+      },
+      "defaultAudioLanguage": "en"
     },
     "contentDetails": {
       "duration": "PT15M",
@@ -5205,7 +5368,7 @@
       "projection": "rectangular"
     },
     "statistics": {
-      "viewCount": "229",
+      "viewCount": "230",
       "likeCount": "8",
       "favoriteCount": "0",
       "commentCount": "1"
